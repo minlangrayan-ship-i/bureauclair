@@ -92,7 +92,7 @@ h2 {
   bottom: 12px;
   pointer-events: none;
 }
-.software-floats span {
+.software-floats > span {
   position: absolute;
   display: flex;
   align-items: center;
@@ -104,17 +104,17 @@ h2 {
   font-size: 14px;
   font-weight: 700;
 }
-.software-floats span:first-child {
+.software-floats > span:first-child {
   top: 8px;
   left: 0;
   transform: rotate(-8deg);
 }
-.software-floats span:nth-child(2) {
+.software-floats > span:nth-child(2) {
   right: 0;
   top: 45px;
   transform: rotate(6deg);
 }
-.software-floats span:last-child {
+.software-floats > span:last-child {
   right: 0;
   bottom: 35px;
   transform: rotate(4deg);
@@ -699,7 +699,7 @@ label {
 [data-theme="dark"] .intro-copy h1 em {
   color: #6230cc;
 }
-[data-theme="dark"] .software-floats span {
+[data-theme="dark"] .software-floats > span {
   color: #161d45;
 }
 [data-theme="dark"] .prompt-example,
@@ -887,18 +887,18 @@ label {
     left: 10px;
     right: 10px;
   }
-  .software-floats span {
+  .software-floats > span {
     font-size: 11px;
     padding: 8px;
     gap: 7px;
   }
-  .software-floats span:first-child {
+  .software-floats > span:first-child {
     top: 5px;
   }
-  .software-floats span:nth-child(2) {
+  .software-floats > span:nth-child(2) {
     top: 18px;
   }
-  .software-floats span:last-child {
+  .software-floats > span:last-child {
     bottom: 0;
   }
   .intro-shortcuts {
@@ -1255,7 +1255,7 @@ label {
   }
 }
 @media (max-width: 767px) {
-  .software-floats span:nth-child(2) {
+  .software-floats > span:nth-child(2) {
     top: 110px;
   }
 }
@@ -1289,7 +1289,7 @@ label {
     font-size: 15px;
     max-width: 440px;
   }
-  .software-floats span:nth-child(2) {
+  .software-floats > span:nth-child(2) {
     left: 15%;
     right: auto;
     top: 95px;
@@ -1357,4 +1357,195 @@ label {
   color: #2b2640;
   font-size: 0.72rem;
   line-height: 1.4;
+}
+
+/* ——— Icônes d’application maison (23/12/2026) ———
+   Pictogrammes originaux sur la couleur de chaque logiciel. Pas de logo de
+   marque : la couleur et le nom suffisent à repérer l’application. */
+.app-tile {
+  --tile-a: #5b4bc4;
+  --tile-b: #8a7cf0;
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 30%;
+  color: #fff;
+  background: linear-gradient(145deg, var(--tile-b), var(--tile-a));
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.28),
+    0 4px 10px -4px var(--tile-a);
+  transition: transform 0.22s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+.app-tile-windows {
+  --tile-a: #0868b8;
+  --tile-b: #2fa4ec;
+}
+.app-tile-word {
+  --tile-a: #1b4592;
+  --tile-b: #3c71c9;
+}
+.app-tile-excel {
+  --tile-a: #0f6b39;
+  --tile-b: #23a35c;
+}
+.app-tile-outlook {
+  --tile-a: #0a5aa8;
+  --tile-b: #1f8ee6;
+}
+.app-tile-powerpoint {
+  --tile-a: #b23a10;
+  --tile-b: #ea6a35;
+}
+.app-tile-pdf {
+  --tile-a: #a51d24;
+  --tile-b: #e04a4f;
+}
+.app-tile-audio {
+  --tile-a: #8a2f7d;
+  --tile-b: #c45cb2;
+}
+.app-tile-ia {
+  --tile-a: #5233c4;
+  --tile-b: #9a7cf5;
+}
+.app-tile-autre {
+  --tile-a: #4f5a75;
+  --tile-b: #7d88a3;
+}
+.software-floats .app-tile svg {
+  color: #fff;
+  width: auto;
+}
+.card-art .app-tile {
+  position: relative;
+  z-index: 1;
+}
+/* Réponse au survol : la tuile se redresse, la flèche avance. */
+.app-card > svg:last-child {
+  transition: transform 0.2s ease;
+}
+.app-card:hover .app-tile,
+.editorial-card:hover .app-tile,
+a:hover > .card-art .app-tile {
+  transform: rotate(-6deg) scale(1.06);
+}
+.app-card:hover > svg:last-child {
+  transform: translateX(4px);
+}
+
+/* ——— Une seule séquence d’entrée sur l’accueil ———
+   Le titre se lève, puis les étiquettes de logiciels se posent une à une. */
+/* Le texte se déplace sans s’effacer : il reste lisible et contrasté
+   pendant toute l’animation. */
+@keyframes bc-rise {
+  from {
+    transform: translateY(18px);
+  }
+}
+@keyframes bc-settle-l {
+  from {
+    opacity: 0;
+    transform: translateY(-14px) rotate(-18deg) scale(0.9);
+  }
+}
+@keyframes bc-settle-r {
+  from {
+    opacity: 0;
+    transform: translateY(-14px) rotate(16deg) scale(0.9);
+  }
+}
+@keyframes bc-photo {
+  from {
+    opacity: 0;
+    transform: scale(1.03);
+  }
+}
+.intro-copy > * {
+  animation: bc-rise 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.intro-copy > :nth-child(2) {
+  animation-delay: 0.08s;
+}
+.intro-copy > :nth-child(3) {
+  animation-delay: 0.18s;
+}
+.intro-copy > :nth-child(4) {
+  animation-delay: 0.26s;
+}
+.software-floats > span:first-child {
+  animation: bc-settle-l 0.55s 0.55s cubic-bezier(0.3, 1.4, 0.5, 1) both;
+}
+.software-floats > span:nth-child(2) {
+  animation: bc-settle-r 0.55s 0.72s cubic-bezier(0.3, 1.4, 0.5, 1) both;
+}
+.software-floats > span:last-child {
+  animation: bc-settle-r 0.55s 0.89s cubic-bezier(0.3, 1.4, 0.5, 1) both;
+}
+.software-floats {
+  z-index: 2;
+}
+.mobile-hero-photo {
+  animation: bc-photo 0.9s ease-out both;
+}
+.intro-shortcuts > a {
+  animation: bc-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.intro-shortcuts > a:nth-child(1) {
+  animation-delay: 0.3s;
+}
+.intro-shortcuts > a:nth-child(2) {
+  animation-delay: 0.38s;
+}
+.intro-shortcuts > a:nth-child(3) {
+  animation-delay: 0.46s;
+}
+.intro-shortcuts > a:nth-child(4) {
+  animation-delay: 0.54s;
+}
+
+/* ——— Retours visibles aux actions ——— */
+.search-form {
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.search-form:focus-within {
+  border-color: #8f7ee3;
+  box-shadow: 0 0 0 4px rgb(103 85 215 / 0.14);
+}
+@keyframes bc-tick {
+  50% {
+    transform: scale(1.25);
+  }
+}
+.step-checklist input[type="checkbox"]:checked {
+  animation: bc-tick 0.28s ease;
+}
+.step-checklist input[type="checkbox"]:checked + span {
+  color: var(--muted);
+  text-decoration: line-through;
+  text-decoration-color: #8f7ee3;
+  transition: color 0.2s ease;
+}
+.step-checklist progress::-webkit-progress-value {
+  transition: width 0.35s ease;
+}
+
+@media (max-width: 760px) {
+  .ai-image-label {
+    right: auto;
+    left: 0.75rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app-tile,
+  .app-card > svg:last-child {
+    transition: none;
+  }
+  .app-card:hover .app-tile,
+  .editorial-card:hover .app-tile,
+  a:hover > .card-art .app-tile,
+  .app-card:hover > svg:last-child {
+    transform: none;
+  }
 }

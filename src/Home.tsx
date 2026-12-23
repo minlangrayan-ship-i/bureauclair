@@ -7,7 +7,6 @@ import {
   ShieldCheck,
   Monitor,
   Play,
-  FileText,
   Keyboard,
   ClipboardCheck,
 } from "lucide-react";
@@ -47,13 +46,13 @@ export default function Home() {
           </div>
           <div className="software-floats" aria-hidden="true">
             <span>
-              <Monitor /> Windows 11
+              <Symbol category="Windows 11" size={18} tile /> Windows 11
             </span>
             <span>
-              <FileText /> Word
+              <Symbol category="Word" size={18} tile /> Word
             </span>
             <span>
-              <Sparkles /> IA au bureau
+              <Symbol category="IA" size={18} tile /> IA au bureau
             </span>
           </div>
           <img
@@ -167,9 +166,7 @@ export default function Home() {
               to={to}
               key={title}
             >
-              <span className="app-icon">
-                <Symbol category={title} size={32} />
-              </span>
+              <Symbol category={title} size={26} tile />
               <div>
                 <h3>{title === "IA" ? "IA au bureau" : title}</h3>
                 <p>{text}</p>
@@ -286,7 +283,7 @@ export default function Home() {
                 key={slug}
                 to={"/guides/" + slug}
               >
-                <Symbol category={g.category} size={36} />
+                <Symbol category={g.category} size={26} tile />
                 <span className="tag">{g.category}</span>
                 <h3>{g.title}</h3>
                 <p>{g.minutes} min indicatives · Exercice</p>

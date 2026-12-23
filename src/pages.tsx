@@ -439,7 +439,7 @@ function GuideIllustration({ category }: { category: string }) {
           <b>{category} · repère visuel</b>
         </div>
         <div className="mock-content">
-          <Symbol category={category} size={50} />
+          <Symbol category={category} size={40} tile />
           <div>
             <span>1. Préparer</span>
             <span>2. Réaliser</span>

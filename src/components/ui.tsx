@@ -14,12 +14,29 @@ import {
   Sparkles,
 } from "lucide-react";
 import type { Content } from "../lib/content";
+// Couleurs d’application : pictogrammes originaux, sans logo de marque.
+// Les logos Microsoft exigent une licence ; seule la couleur aide à repérer.
+const appKeys: [string, string][] = [
+  ["Windows", "windows"],
+  ["Word", "word"],
+  ["Excel", "excel"],
+  ["Outlook", "outlook"],
+  ["PowerPoint", "powerpoint"],
+  ["PDF", "pdf"],
+  ["Réunions", "audio"],
+  ["Audio", "audio"],
+  ["IA", "ia"],
+];
+export const appKey = (category: string) =>
+  appKeys.find(([name]) => category.includes(name))?.[1] || "autre";
 export function Symbol({
   category,
   size = 24,
+  tile = false,
 }: {
   category: string;
   size?: number;
+  tile?: boolean;
 }) {
   const Icon = category.includes("Windows")
     ? Monitor
@@ -29,14 +46,23 @@ export function Symbol({
         ? Mail
         : category === "PowerPoint"
           ? Presentation
-          : category === "Audio"
+          : category === "Audio" || category === "Réunions"
             ? Headphones
             : category === "IA"
               ? Sparkles
               : category === "Confidentialité"
                 ? ShieldCheck
                 : FileText;
-  return <Icon size={size} aria-hidden="true" />;
+  if (!tile) return <Icon size={size} aria-hidden="true" />;
+  return (
+    <span
+      className={"app-tile app-tile-" + appKey(category)}
+      style={{ width: size + 16, height: size + 16 }}
+      aria-hidden="true"
+    >
+      <Icon size={size} strokeWidth={1.9} />
+    </span>
+  );
 }
 export function PageHead({
   eyebrow = "À votre rythme",
@@ -74,7 +100,7 @@ export function ContentCard({
         <div
           className={`card-art art-${item.category.toLowerCase().split(" ")[0]}`}
         >
-          <Symbol category={item.category} size={42} />
+          <Symbol category={item.category} size={34} tile />
           <span className="art-lines" aria-hidden="true">
             <i />
             <i />

@@ -16,11 +16,15 @@ Le partage se donne depuis le compte de la personne : c’est elle (ou le servic
 
 ### 1. Choisir le bon niveau d’accès
 
+::: document Peut afficher : voir les créneaux | Peut modifier : créer et changer des rendez-vous | !Délégué : en plus, répondre aux invitations en son nom
+
 Peut afficher : vous voyez les créneaux. Peut modifier : vous créez et changez des rendez-vous. Délégué : en plus, vous recevez et répondez aux invitations en son nom. Pour un secrétariat de direction, Délégué est le plus courant ; Peut modifier suffit si elle gère elle-même ses invitations.
 
 **Contrôle :** le niveau choisi est écrit dans un mail de la personne.
 
 ### 2. Faire accorder le partage
+
+::: repere Clic droit sur Calendrier > Partage > Autorisations de calendrier > Ajouter
 
 La personne ouvre son calendrier, clic droit sur Calendrier > Partage > Autorisations de calendrier (ou bouton Partager dans le nouvel Outlook), ajoute votre nom et choisit le niveau. Pour Délégué dans Outlook classique : Fichier > Paramètres du compte > Accès délégué > Ajouter.
 
@@ -28,17 +32,23 @@ La personne ouvre son calendrier, clic droit sur Calendrier > Partage > Autorisa
 
 ### 3. Ouvrir son agenda
 
+::: repere Calendrier > Ajouter un calendrier > À partir du carnet d’adresses
+
 Cliquez sur Accepter dans le message reçu. Sinon : Calendrier > Ajouter un calendrier > À partir du carnet d’adresses (ou Ajouter un calendrier > Ajouter depuis l’annuaire), tapez son nom.
 
 **Contrôle :** son agenda apparaît sous Calendriers partagés ; cochez-le pour l’afficher à côté du vôtre.
 
 ### 4. Créer un rendez-vous dans son agenda
 
+::: repere Cliquer sur son agenda > Double-clic sur le créneau > Vérifier l’organisateur
+
 Cliquez sur son agenda (son onglet en couleur) avant de double-cliquer sur le créneau. Vérifiez le nom en haut de la fenêtre : l’organisateur doit être elle. Pour une réunion avec des invités, ils recevront l’invitation envoyée « de la part de » la directrice.
 
 **Contrôle :** le rendez-vous apparaît dans son agenda, pas dans le vôtre.
 
 ### 5. Respecter les éléments privés
+
+::: document Jeudi 10:00 – 11:00 | !Privé (cadenas) : seul l’horaire est visible
 
 Les rendez-vous marqués Privé (icône cadenas) n’affichent que « Privé » et l’horaire. Ne demandez pas à les voir : ils servent justement à cela. Rappelez à la personne de marquer Privé les rendez-vous médicaux ou personnels.
 

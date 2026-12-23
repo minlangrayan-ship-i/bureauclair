@@ -16,11 +16,15 @@ Listez vos réponses les plus fréquentes et faites-les valider si elles engagen
 
 ### 1. Configurer la signature
 
+::: repere Fichier > Options > Courrier > Signatures > Nouveau
+
 Outlook classique : Fichier > Options > Courrier > Signatures > Nouveau. Nouvel Outlook : Paramètres > Comptes > Signatures. Nom, fonction, service, téléphone, adresse. Choisissez-la par défaut pour les nouveaux messages, et une version courte pour les réponses.
 
 **Contrôle :** un nouveau message affiche la signature automatiquement.
 
 ### 2. Rédiger un modèle neutre
+
+::: document Bonjour, | !Pour constituer votre dossier, merci de nous adresser : … | Rendez-vous le [date] à [heure].
 
 Dans un nouveau message, écrivez la réponse type : « Bonjour, Pour constituer votre dossier, merci de nous adresser : … » Pas de prénom ni de date : ce sont eux qui créent les erreurs.
 
@@ -28,17 +32,24 @@ Dans un nouveau message, écrivez la réponse type : « Bonjour, Pour constituer
 
 ### 3. Enregistrer dans Mes modèles
 
+::: repere Message > Mes modèles > + Modèle > Enregistrer
+
 Dans un message ou une réponse : Message > Mes modèles (parfois dans Insérer ou sous les « … »). Cliquez sur + Modèle, donnez un titre court (« Pièces dossier inscription »), collez le texte, Enregistrer.
 
 **Contrôle :** le modèle apparaît dans le volet Mes modèles.
 
 ### 4. Insérer un modèle dans une réponse
 
+::: touches Ctrl + R
+::: repere Mes modèles > Cliquer sur le titre du modèle
+
 Ctrl + R pour répondre, placez le curseur, ouvrez Mes modèles et cliquez sur le titre. Complétez les éléments entre crochets [date du rendez-vous].
 
 **Contrôle :** aucun crochet ne reste dans le message envoyé.
 
 ### 5. Relire et maintenir
+
+::: fichiers !Pièces dossier inscription – vérifié le 23/12/2026 | Horaires d’accueil – vérifié le 23/12/2026
 
 À chaque changement de procédure (horaires, pièces), mettez à jour le modèle le jour même. Partagez les textes validés avec l’équipe pour que tout le monde réponde la même chose.
 

@@ -16,11 +16,15 @@ Ajoutez une colonne N° d’ordre remplie 1, 2, 3… : elle permet de retrouver 
 
 ### 1. Cliquer dans le tableau, pas sur une colonne
 
+::: document Avertissement de tri | !Étendre la sélection | Continuer avec la sélection en cours
+
 Cliquez sur une seule cellule du tableau. Si vous sélectionnez une colonne entière, Excel affiche « Avertissement de tri » : choisissez alors Étendre la sélection.
 
 **Contrôle :** aucun message « Continuer avec la sélection en cours » n’a été validé.
 
 ### 2. Ouvrir le tri personnalisé
+
+::: repere Données > Trier > Cocher « Mes données ont des en-têtes »
 
 Données > Trier. Cochez Mes données ont des en-têtes : la liste propose alors les noms de colonnes et non « Colonne A ».
 
@@ -28,17 +32,23 @@ Données > Trier. Cochez Mes données ont des en-têtes : la liste propose alors
 
 ### 3. Définir les niveaux
 
+::: repere Trier par Échéance > Du plus ancien au plus récent > Ajouter un niveau > Puis par Service
+
 Trier par Échéance, Valeurs des cellules, Du plus ancien au plus récent. Cliquez sur Ajouter un niveau : Puis par Service, De A à Z. Validez.
 
 **Contrôle :** les premières lignes ont les échéances les plus anciennes ; à date égale, les services sont alphabétiques.
 
 ### 4. Vérifier deux lignes au hasard
 
+::: document N° d’ordre 11 : DOS-031, RH, 02/01/2027 | !N° d’ordre 12 : DOS-044, Achats, 03/01/2027 | N° d’ordre 13 : DOS-052, Achats, 03/01/2027
+
 Choisissez deux dossiers que vous connaissez et comparez nom, service, montant et échéance avec la source ou l’ordre initial.
 
 **Contrôle :** les informations de chaque dossier sont restées ensemble.
 
 ### 5. Revenir à l’ordre initial si besoin
+
+::: repere Données > Trier > Trier par N° d’ordre > Du plus petit au plus grand
 
 Triez sur N° d’ordre, du plus petit au plus grand.
 

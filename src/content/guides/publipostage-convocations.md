@@ -16,11 +16,15 @@ Préparez la liste Excel : une ligne d’en-têtes (Civilité, Prénom, Nom, Adr
 
 ### 1. Démarrer la fusion
 
+::: repere Publipostage > Démarrer la fusion et le publipostage > Lettres
+
 Ouvrez la lettre type dans Word. Publipostage > Démarrer la fusion et le publipostage > Lettres.
 
 **Contrôle :** l’onglet Publipostage est actif et la lettre est ouverte.
 
 ### 2. Relier la liste
+
+::: repere Publipostage > Sélection des destinataires > Utiliser une liste existante
 
 Publipostage > Sélection des destinataires > Utiliser une liste existante. Choisissez le fichier Excel, puis la feuille, en laissant cochée La première ligne de données contient des en-têtes de colonnes.
 
@@ -28,11 +32,16 @@ Publipostage > Sélection des destinataires > Utiliser une liste existante. Choi
 
 ### 3. Insérer les champs
 
+::: repere Publipostage > Insérer un champ de fusion > Civilité, Prénom, Nom
+::: document !«Civilité» «Prénom» «Nom» | «Adresse» | «CP» «Ville»
+
 Placez le curseur où doit apparaître l’adresse, puis Insérer un champ de fusion > Civilité, espace, Prénom, espace, Nom… Faites de même pour la formule « Madame, Monsieur » si votre liste porte la civilité, et pour le numéro d’adhérent dans les références.
 
 **Contrôle :** les champs apparaissent entre chevrons, par exemple «Nom».
 
 ### 4. Contrôler avec l’aperçu
+
+::: repere Publipostage > Aperçu des résultats > Flèches suivant / précédent
 
 Publipostage > Aperçu des résultats. Parcourez avec les flèches : premier, dernier et quelques destinataires au milieu. Cherchez une personne précise avec Rechercher un destinataire.
 
@@ -40,11 +49,16 @@ Publipostage > Aperçu des résultats. Parcourez avec les flèches : premier, de
 
 ### 5. Corriger le format des dates et montants
 
+::: touches Alt + F9 | F9
+::: document !{ MERGEFIELD DateAG \@ "dd/MM/yyyy" }
+
 Si une date apparaît en 12/23/2026 ou 46014, Alt + F9 affiche le code du champ : ajoutez à l’intérieur, après le nom du champ, \@ "dd/MM/yyyy", puis Alt + F9 et F9.
 
 **Contrôle :** la date s’affiche au format 23/12/2026.
 
 ### 6. Terminer la fusion
+
+::: repere Publipostage > Terminer et fusionner > Modifier des documents individuels > Tous
 
 Terminer et fusionner > Modifier des documents individuels > Tous. Word crée un nouveau document de 40 lettres que vous pouvez relire, enregistrer en PDF ou imprimer.
 

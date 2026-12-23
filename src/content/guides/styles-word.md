@@ -16,11 +16,15 @@ Affichez les marques de mise en forme (Accueil > ¶) pour voir les retours à la
 
 ### 1. Ouvrir le volet de navigation
 
+::: repere Affichage > Volet de navigation
+
 Affichage > cochez Volet de navigation. Il est vide ou incomplet tant que les titres ne sont que du gras.
 
 **Contrôle :** le volet est ouvert à gauche.
 
 ### 2. Appliquer les styles de titres
+
+::: repere Cliquer dans le titre > Accueil > Styles > Titre 1
 
 Cliquez dans un titre de partie, puis Accueil > Styles > Titre 1. Faites de même avec Titre 2 pour les sous-parties. Pas besoin de sélectionner le texte : le style s’applique au paragraphe entier.
 
@@ -28,17 +32,24 @@ Cliquez dans un titre de partie, puis Accueil > Styles > Titre 1. Faites de mêm
 
 ### 3. Remettre le corps de texte en Normal
 
+::: repere Accueil > Styles > Normal
+::: touches Ctrl + Espace
+
 Sélectionnez un paragraphe mis en forme à la main, puis Accueil > Styles > Normal. Pour nettoyer un passage collé depuis un mail, Ctrl + Espace retire la mise en forme manuelle des caractères.
 
 **Contrôle :** la police et l’interligne sont identiques partout.
 
 ### 4. Modifier un style une seule fois
 
+::: repere Clic droit sur Titre 1 > Modifier > Police, taille, espacement > OK
+
 Clic droit sur Titre 1 dans la galerie > Modifier : police, taille, couleur, espacement avant/après, cochez « Paragraphes solidaires » pour éviter un titre seul en bas de page. Validez : tous les Titre 1 changent ensemble.
 
 **Contrôle :** les titres de même niveau sont strictement identiques.
 
 ### 5. Insérer le sommaire
+
+::: repere Références > Table des matières > Table automatique
 
 Placez-vous en page 2, puis Références > Table des matières > Table automatique. Après une modification, clic dans la table > Mettre à jour la table > Mettre à jour toute la table.
 

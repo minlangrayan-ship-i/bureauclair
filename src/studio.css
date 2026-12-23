@@ -274,3 +274,15 @@
     font-size: 27px;
   }
 }
+.model-choice {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.8rem 1rem;
+  margin: 0 0 1rem;
+  display: grid;
+  gap: 0.5rem;
+}
+.model-choice legend {
+  font-weight: 700;
+  padding: 0 0.3rem;
+}

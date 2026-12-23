@@ -16,11 +16,16 @@ Une seule ligne d’en-têtes, pas de ligne vide au milieu, une valeur par cellu
 
 ### 1. Activer les filtres
 
+::: repere Données > Filtrer
+::: touches Ctrl + Maj + L
+
 Cliquez dans le tableau puis Données > Filtrer (ou Ctrl + Maj + L). Une flèche apparaît dans chaque en-tête.
 
 **Contrôle :** toutes les colonnes ont leur flèche, pas seulement la première.
 
 ### 2. Filtrer sur le service
+
+::: repere Flèche de Service > Décocher Sélectionner tout > Cocher Achats > OK
 
 Flèche de Service > décochez (Sélectionner tout) > cochez Achats > OK. La flèche devient un entonnoir et les numéros de ligne passent en bleu.
 
@@ -28,17 +33,23 @@ Flèche de Service > décochez (Sélectionner tout) > cochez Achats > OK. La fl�
 
 ### 3. Ajouter le statut
 
+::: repere Flèche de Statut > Cocher En attente > OK
+
 Flèche de Statut > cochez seulement En attente. Les filtres se cumulent : les lignes doivent remplir les deux conditions. Pour une date, utilisez Filtres chronologiques > Avant… plutôt que de cocher chaque jour.
 
 **Contrôle :** chaque ligne visible affiche bien Achats et En attente.
 
 ### 4. Compter et copier sans erreur
 
+::: document Barre d’état : | !21 enregistrements trouvés sur 80 | Somme : 14 350 €
+
 Sélectionnez la colonne Montant : la barre d’état donne la somme des seules cellules visibles. Pour une formule qui ignore les lignes masquées, utilisez SOUS.TOTAL(109;plage). Pour diffuser la liste, copiez la zone filtrée et collez-la dans un nouveau fichier : seules les lignes visibles sont copiées.
 
 **Contrôle :** le nombre de lignes collées égale le nombre annoncé dans la barre d’état.
 
 ### 5. Revenir au tableau complet
+
+::: repere Données > Effacer
 
 Données > Effacer retire tous les critères en une fois. Les flèches restent pour la prochaine fois.
 

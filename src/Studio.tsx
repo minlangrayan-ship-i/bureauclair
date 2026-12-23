@@ -24,6 +24,7 @@ export default function Studio() {
   const [exported, setExported] = useState({ text: "", notes: initialNotes });
   const [status, setStatus] = useState<Status>("idle");
   const [message, setMessage] = useState("Le moteur n’est pas chargé.");
+  const [model, setModel] = useState<"small" | "base">("small");
   const [error, setError] = useState("");
   const [file, setFile] = useState<File | null>(null);
   const [consent, setConsent] = useState(false);
@@ -169,7 +170,7 @@ export default function Studio() {
       "Préparation du téléchargement. Cela peut prendre plusieurs minutes.",
     );
     setPercent(null);
-    createWorker().postMessage({ type: "load", device: "wasm" });
+    createWorker().postMessage({ type: "load", device: "wasm", model });
     timer.current = setTimeout(
       () =>
         fail(
@@ -442,6 +443,34 @@ export default function Studio() {
                   </option>
                 </select>
               </label>
+              <fieldset className="model-choice" disabled={busy || modelReady.current}>
+                <legend>Précision de la transcription</legend>
+                <label className="checkbox">
+                  <input
+                    type="radio"
+                    name="model"
+                    checked={model === "small"}
+                    onChange={() => setModel("small")}
+                  />
+                  <span>
+                    <strong>Précise (recommandée)</strong> · environ 240 Mo à
+                    télécharger une fois · environ 1 mot faux sur 7 lors de
+                    notre essai
+                  </span>
+                </label>
+                <label className="checkbox">
+                  <input
+                    type="radio"
+                    name="model"
+                    checked={model === "base"}
+                    onChange={() => setModel("base")}
+                  />
+                  <span>
+                    <strong>Légère</strong> · environ 80 Mo · plus rapide mais
+                    environ 1 mot faux sur 3 : pour un ordinateur ancien
+                  </span>
+                </label>
+              </fieldset>
               <label className="checkbox consent">
                 <input
                   type="checkbox"
@@ -451,7 +480,7 @@ export default function Studio() {
                 />
                 <span>
                   J’autorise le téléchargement du modèle depuis Hugging Face et
-                  de son moteur (plus de 100 Mo possibles). Cela n’envoie pas
+                  de son moteur ({model === "small" ? "environ 240 Mo" : "environ 80 Mo"}). Cela n’envoie pas
                   mon enregistrement.
                 </span>
               </label>

@@ -11,16 +11,30 @@ const loadPipeline = pipeline as unknown as (
   model: string,
   options: Record<string, unknown>,
 ) => Promise<ASR>;
+// Modèles proposés, révisions figées. Mesure du 23/12/2026 sur 25 phrases
+// françaises lues (FLEURS) : base 32 % de mots faux, small 14 %, tiny 170 %
+// (tiny invente des phrases entières : il n’est plus proposé).
+const models: Record<string, { id: string; revision: string }> = {
+  base: {
+    id: "Xenova/whisper-base",
+    revision: "64da57285918e20ea79ea5c88eed7197933abaa8",
+  },
+  small: {
+    id: "Xenova/whisper-small",
+    revision: "2d67713f236afa48a18992566e7647f6ca848e13",
+  },
+};
 let transcriber: ASR | undefined;
 self.onmessage = async ({ data }) => {
   const start = performance.now();
   try {
     if (data.type === "load") {
+      const model = models[data.model] ?? models.small;
       transcriber = await loadPipeline(
         "automatic-speech-recognition",
-        "Xenova/whisper-tiny",
+        model.id,
         {
-          revision: "5332fcc35e32a33b86612b9a57a89be7906102b1",
+          revision: model.revision,
           device: data.device || "wasm",
           dtype: "q8",
           progress_callback: (p: unknown) =>

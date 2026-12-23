@@ -16,11 +16,15 @@ Au bureau, la sauvegarde relève d’abord de la politique informatique : demand
 
 ### 1. Repérer où sont vos fichiers
 
+::: touches Windows + E
+
 Dans l’Explorateur (Windows + E), regardez la colonne de gauche : OneDrive – [organisation], Ce PC, lecteurs réseau. Un nuage ou une coche verte dans la colonne État indique un fichier OneDrive. Un fichier sur le Bureau local n’est souvent sauvegardé nulle part.
 
 **Contrôle :** vous savez dire pour chaque dossier de travail s’il est local, réseau ou cloud.
 
 ### 2. Comprendre synchroniser ≠ sauvegarder
+
+::: document Synchroniser : la dernière version partout, y compris l’erreur | !Sauvegarder : des états passés que l’on peut restaurer
 
 La synchronisation copie partout la dernière version, y compris une suppression ou un écrasement. Une sauvegarde garde des états passés. Retenez la règle 3-2-1 : trois copies, sur deux supports, dont une hors du bureau — c’est le service informatique qui l’organise.
 
@@ -28,17 +32,23 @@ La synchronisation copie partout la dernière version, y compris une suppression
 
 ### 3. Protéger les dossiers du poste
 
+::: repere Paramètres > Comptes > Sauvegarde Windows
+
 Sous Windows 11, l’application Sauvegarde Windows (ou Paramètres > Comptes > Sauvegarde Windows) propose de rattacher Bureau, Documents et Images à OneDrive. Activez-la seulement si votre organisation l’autorise ; elle peut être gérée par l’administrateur.
 
 **Contrôle :** Bureau et Documents affichent une icône d’état OneDrive.
 
 ### 4. Tester une restauration de version
 
+::: repere Clic droit sur le fichier > Historique des versions > Restaurer
+
 Créez un fichier test, enregistrez-le, modifiez-le, réenregistrez. Clic droit > Historique des versions (ou Afficher plus d’options > Historique des versions). Restaurez la première version.
 
 **Contrôle :** le contenu d’origine est revenu.
 
 ### 5. Tester la corbeille
+
+::: repere Corbeille > Clic droit sur le fichier > Restaurer
 
 Supprimez le fichier test. Retrouvez-le dans la Corbeille de Windows, ou dans la corbeille OneDrive en ligne si le fichier était synchronisé. Restaurez-le puis supprimez-le définitivement.
 

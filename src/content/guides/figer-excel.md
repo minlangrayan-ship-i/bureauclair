@@ -16,11 +16,15 @@ Vérifiez que les en-têtes sont sur une seule ligne, sans cellule fusionnée, e
 
 ### 1. Revenir en haut de la feuille
 
+::: touches Ctrl + Début
+
 Ctrl + Début vous ramène en A1. Si un titre occupe les lignes 1 et 2, les en-têtes sont par exemple en ligne 3 : c’est important pour l’étape suivante.
 
 **Contrôle :** la ligne d’en-têtes est visible à l’écran.
 
 ### 2. Figer la ligne supérieure (cas simple)
+
+::: repere Affichage > Figer les volets > Figer la ligne supérieure
 
 Si les en-têtes sont en ligne 1 : Affichage > Figer les volets > Figer la ligne supérieure. Un trait fin apparaît sous la ligne 1.
 
@@ -28,11 +32,15 @@ Si les en-têtes sont en ligne 1 : Affichage > Figer les volets > Figer la ligne
 
 ### 3. Figer lignes et colonne ensemble
 
+::: repere Cliquer en B4 > Affichage > Figer les volets > Figer les volets
+
 Si les en-têtes sont en ligne 3 et le numéro de dossier en colonne A, cliquez sur B4 : tout ce qui est au-dessus et à gauche de la cellule active sera figé. Puis Affichage > Figer les volets > Figer les volets.
 
 **Contrôle :** en défilant vers le bas, les lignes 1 à 3 restent ; vers la droite, la colonne A reste.
 
 ### 4. Annuler ou corriger
+
+::: repere Affichage > Figer les volets > Libérer les volets
 
 Si la zone figée est trop grande, Affichage > Figer les volets > Libérer les volets, sélectionnez la bonne cellule et recommencez.
 

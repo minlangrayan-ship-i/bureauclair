@@ -1,3 +1,4 @@
+import { illustrateSteps } from "./lib/clickpath";
 import ProfessionalGuide from "./components/ProfessionalGuide";
 import ArticleCaseStudy from "./components/ArticleCaseStudy";
 import { learningTasks } from "./content/learning";
@@ -41,7 +42,6 @@ import {
   Markdown,
   PageHead,
   Symbol,
-  StepChecklist,
 } from "./components/ui";
 import { exportTxt } from "./lib/export";
 import QueryInput from "./components/QueryInput";
@@ -255,7 +255,7 @@ export function Detail({ article = false }: { article?: boolean }) {
       : Array.from(item.body.matchAll(/^## (.+)$/gm), (x) => x[1]);
   const copyBody = task
     ? `${task.outcome}\n\nPrérequis : ${task.prerequisites}\nCompatibilité : ${task.version}\n\n${task.steps.map(([title, text], i) => `${i + 1}. ${title}\n${text}`).join("\n\n")}\n\nPiège fréquent : ${task.pitfall}\nSource : ${task.source}`
-    : item.body.replace(/^#{1,6} /gm, "");
+    : item.body.replace(/^::: .*\n\n?/gm, "").replace(/^#{1,6} /gm, "");
   return (
     <>
       <PageHead
@@ -272,9 +272,6 @@ export function Detail({ article = false }: { article?: boolean }) {
               {new Date(item.updated).toLocaleDateString("fr-FR")}
             </span>
           </div>
-          {!article && !task && !business && (
-            <GuideIllustration category={item.category} />
-          )}
           {!article && item.slug === "copier-un-fichier" && (
             <section className="guide-video">
               <h2>Voir le principe en quelques secondes</h2>
@@ -312,12 +309,13 @@ export function Detail({ article = false }: { article?: boolean }) {
           ) : task ? (
             <ProfessionalGuide task={task} />
           ) : (
-            <Markdown body={item.body} />
+            <Markdown
+              body={
+                article ? item.body : illustrateSteps(item.body, item.category)
+              }
+            />
           )}
           {article && <ArticleCaseStudy slug={item.slug} />}
-          {!article && !task && !business && (
-            <StepChecklist key={item.slug} body={item.body} />
-          )}
           {item.shortcuts?.length ? (
             <aside className="shortcut-panel">
               <h2>À garder sous la main</h2>
@@ -426,33 +424,6 @@ export function Detail({ article = false }: { article?: boolean }) {
         </div>
       </section>
     </>
-  );
-}
-function GuideIllustration({ category }: { category: string }) {
-  return (
-    <figure className="guide-illustration">
-      <div className="mock-window">
-        <div className="mock-title">
-          <span />
-          <span />
-          <span />
-          <b>{category} · repère visuel</b>
-        </div>
-        <div className="mock-content">
-          <Symbol category={category} size={40} tile />
-          <div>
-            <span>1. Préparer</span>
-            <span>2. Réaliser</span>
-            <span>
-              3. Vérifier <Check size={16} />
-            </span>
-          </div>
-        </div>
-      </div>
-      <figcaption>
-        Schéma pédagogique BureauClair, pas une capture du logiciel.
-      </figcaption>
-    </figure>
   );
 }
 export function Prompts() {

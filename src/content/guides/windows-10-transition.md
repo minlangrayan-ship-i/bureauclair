@@ -16,11 +16,16 @@ Ne lancez pas vous-même une mise à niveau sur un poste professionnel : elle pe
 
 ### 1. Vérifier votre version
 
+::: touches Windows + R
+::: repere Taper winver > Entrée
+
 Windows + R, tapez winver, Entrée. Notez la version et le numéro de build. Dans Paramètres > Mise à jour et sécurité > Windows Update, un message peut indiquer si le poste est compatible avec Windows 11.
 
 **Contrôle :** vous pouvez donner au support la version exacte du poste.
 
 ### 2. Inventorier les logiciels
+
+::: repere Paramètres > Applications
 
 Paramètres > Applications : notez les logiciels métier, ceux qui ont une licence ou un code (comptabilité, paie, scanner, signature). Pour chacun, qui l’a installé et où sont ses données.
 
@@ -28,17 +33,23 @@ Paramètres > Applications : notez les logiciels métier, ceux qui ont une licen
 
 ### 3. Repérer ce qui est stocké seulement sur le poste
 
+::: fichiers Bureau | Documents | Téléchargements | !Signatures Outlook | !Archives Outlook (.pst) | Favoris du navigateur
+
 Bureau, Documents, Téléchargements, dossiers créés à la racine du disque C:. Notez aussi les signatures Outlook, les modèles Word personnels, les favoris du navigateur et les fichiers PST d’archives Outlook.
 
 **Contrôle :** chaque dossier local important a un emplacement de sauvegarde prévu.
 
 ### 4. Noter les périphériques et accès
 
+::: repere Paramètres > Périphériques > Imprimantes et scanners
+
 Imprimantes et scanners (Paramètres > Périphériques), lecteurs réseau (Ce PC > Emplacements réseau), sites internes, cartes à puce ou clés de sécurité. Ne notez jamais de mot de passe dans cette liste.
 
 **Contrôle :** vous savez quelle imprimante et quel lecteur réseau doivent être reconnectés.
 
 ### 5. Préparer le premier jour
+
+::: document Jour J, dans l’ordre : | Connexion | Messagerie | Fichiers | !Logiciels métier | Impression
 
 Transmettez l’inventaire au service informatique. Après la migration, testez dans l’ordre : connexion, messagerie, fichiers, logiciels métier, impression. Notez tout écart avec le nom du logiciel et le message d’erreur.
 

@@ -16,11 +16,15 @@ Demandez quel matériel est prévu : ordinateur relié à un vidéoprojecteur (d
 
 ### 1. Afficher la zone de notes
 
+::: repere Affichage > Notes
+
 Affichage > Notes, ou cliquez sur Notes dans la barre d’état en bas. La zone « Cliquez pour ajouter des notes » apparaît sous la diapositive ; agrandissez-la en tirant sa bordure.
 
 **Contrôle :** la zone de notes est visible sous chaque diapositive.
 
 ### 2. Écrire des notes utiles
+
+::: document Note de la diapositive 3 : | !Message : les délais ont baissé de 12 à 8 jours. | Source : tableau de suivi, novembre. | Transition : « Voyons ce que cela change pour vous. »
 
 Trois à cinq lignes : le message clé, le chiffre exact avec sa source, la phrase de transition vers la diapositive suivante. Pas de texte rédigé à lire mot à mot.
 
@@ -28,17 +32,24 @@ Trois à cinq lignes : le message clé, le chiffre exact avec sa source, la phra
 
 ### 3. Activer le mode Présentateur
 
+::: repere Diaporama > Utiliser le mode Présentateur
+::: touches Alt + F5
+
 Diaporama > cochez Utiliser le mode Présentateur et vérifiez le moniteur choisi. Lancez avec Alt + F5 pour tester. Votre écran montre la diapositive actuelle, la suivante, les notes et un chronomètre.
 
 **Contrôle :** le projecteur (ou le second écran) n’affiche que la diapositive.
 
 ### 4. Corriger si les écrans sont inversés
 
+::: repere Paramètres d’affichage > Permuter mode Présentateur et diaporama
+
 En mode Présentateur, en haut : Paramètres d’affichage > Permuter mode Présentateur et diaporama.
 
 **Contrôle :** vos notes sont sur votre écran, pas sur le grand écran.
 
 ### 5. Imprimer une version de secours
+
+::: repere Fichier > Imprimer > Diapositives pleine page > Pages de notes
 
 Fichier > Imprimer > Diapositives pleine page > choisissez Pages de notes. Chaque page montre la diapositive et ses notes. Une copie PDF sur clé USB complète la précaution.
 

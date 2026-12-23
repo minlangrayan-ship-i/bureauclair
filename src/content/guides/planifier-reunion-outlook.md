@@ -16,11 +16,15 @@ Préparez la liste des participants en distinguant obligatoires et facultatifs, 
 
 ### 1. Créer la demande de réunion
 
+::: repere Calendrier > Nouvelle réunion > Ajouter les participants
+
 Calendrier > Nouvelle réunion (ou Nouvel événement). Saisissez l’objet : « Comité de pilotage projet X – décision sur le budget ». Ajoutez les obligatoires dans À, les facultatifs dans Facultatif.
 
 **Contrôle :** l’objet dit de quoi on parle et ce qu’on attend.
 
 ### 2. Ouvrir l’Assistant Planification
+
+::: repere Onglet Assistant Planification
 
 Onglet Assistant Planification (Outlook classique) ou bouton Assistant de planification (nouvel Outlook). Chaque ligne montre une personne : bleu = occupé, violet hachuré = absent du bureau, blanc = libre, gris clair = hors heures de travail.
 
@@ -28,11 +32,15 @@ Onglet Assistant Planification (Outlook classique) ou bouton Assistant de planif
 
 ### 3. Choisir un créneau
 
+::: document Bleu : occupé | Violet hachuré : absent | !Blanc : libre pour tous
+
 Regardez la zone Heures suggérées ou cherchez une colonne entièrement blanche pour les obligatoires. Cliquez dessus : l’heure de début et de fin se mettent à jour.
 
 **Contrôle :** aucun participant obligatoire n’est en bleu ou en violet sur le créneau.
 
 ### 4. Ajouter salle et visio
+
+::: repere Salles > Choisir la salle > Activer Réunion Teams
 
 Bouton Salles ou Recherche de salle pour choisir une salle libre et de bonne capacité. Activez Réunion Teams si quelqu’un participe à distance : le lien s’ajoute dans le corps.
 
@@ -40,11 +48,15 @@ Bouton Salles ou Recherche de salle pour choisir une salle libre et de bonne cap
 
 ### 5. Rédiger le corps et envoyer
 
+::: repere Options de réponse > Demander des réponses > Envoyer
+
 Dans le corps : ordre du jour, documents à lire avant (en lien, pas en pièce jointe lourde), décision attendue. Vérifiez Options de réponse : Demander des réponses. Envoyez.
 
 **Contrôle :** l’invitation apparaît dans votre agenda avec la salle.
 
 ### 6. Suivre les réponses
+
+::: repere Ouvrir la réunion > Suivi > Envoyer la mise à jour
 
 Ouvrez la réunion > Suivi (ou la liste des participants) : acceptée, provisoire, refusée, sans réponse. Relancez seulement ceux sans réponse. Pour changer l’heure, modifiez la réunion et choisissez Envoyer la mise à jour : n’envoyez jamais une deuxième invitation.
 

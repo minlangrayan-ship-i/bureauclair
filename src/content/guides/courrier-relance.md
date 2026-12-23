@@ -16,11 +16,15 @@ Vérifiez dans la comptabilité que la facture est vraiment impayée : un vireme
 
 ### 1. Poser la structure du courrier
 
+::: document Association Exemple – 12 rue des Lilas | Société Cliente – Service comptabilité | Lyon, le 23 décembre 2026 | !Objet : Relance – facture n° FAC-2026-118 du 31/10/2026 | Réf. client : C-0457
+
 En haut à gauche : votre organisation. Plus bas à droite : le destinataire. Puis lieu et date, Objet : Relance – facture n° FAC-2026-118 du 31/10/2026, Références : numéro client. Utilisez le modèle de courrier de votre organisation s’il existe.
 
 **Contrôle :** le destinataire comprend le sujet en lisant seulement l’objet.
 
 ### 2. Première relance : rappeler sans accuser
+
+::: document Madame, Monsieur, | !Sauf erreur de notre part, la facture n° FAC-2026-118 de 1 260 € TTC, échue le 30/11/2026, reste impayée. | Si le règlement a été effectué entre-temps, merci de ne pas tenir compte de ce courrier.
 
 « Sauf erreur de notre part, la facture n° FAC-2026-118 d’un montant de 1 260 € TTC, échue le 30 novembre 2026, reste à ce jour impayée. Il s’agit peut-être d’un oubli. Nous vous remercions de bien vouloir procéder à son règlement dans les meilleurs délais. Si le paiement a été effectué entre-temps, merci de ne pas tenir compte de ce courrier. »
 
@@ -28,17 +32,23 @@ En haut à gauche : votre organisation. Plus bas à droite : le destinataire. Pu
 
 ### 3. Deuxième relance : fixer un délai
 
+::: document Malgré notre relance du 23/12/2026, … | !Nous vous remercions de régler cette somme avant le 15/01/2027.
+
 Quinze jours plus tard sans paiement : rappelez la première relance avec sa date, demandez le règlement sous huit jours, rappelez les pénalités de retard prévues dans vos conditions. Entre professionnels, l’indemnité forfaitaire pour frais de recouvrement de 40 € s’applique si elle figure sur la facture. Proposez un contact pour un échéancier.
 
 **Contrôle :** le délai est une date précise, pas « rapidement ».
 
 ### 4. Mise en demeure : un acte à part
 
+::: document Lettre recommandée avec avis de réception | !Objet : Mise en demeure de payer | Somme due, délai accordé, suite envisagée
+
 Si rien ne bouge, la mise en demeure est un courrier distinct, envoyé en recommandé avec avis de réception. Il doit contenir les mots « mise en demeure », la somme due, le délai accordé et la suite envisagée. Il fait courir les intérêts : faites-le valider par votre responsable.
 
 **Contrôle :** le courrier est signé par une personne habilitée.
 
 ### 5. Relire et archiver
+
+::: fichiers 2026-12-23_relance-1_FAC-2026-118.pdf | !2027-01-07_relance-2_FAC-2026-118.pdf
 
 Relisez nom, montant, numéro. Enregistrez en PDF dans le dossier client avec un nom daté (2026-12-23_relance-2_FAC-2026-118.pdf) et notez la date d’envoi dans le tableau de suivi.
 

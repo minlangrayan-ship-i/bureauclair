@@ -16,11 +16,15 @@ Enregistrez le Word (Ctrl + S). Utilisez des styles Titre 1 et Titre 2 pour les 
 
 ### 1. Finaliser les révisions
 
+::: repere Révision > Accepter > Accepter toutes les modifications
+
 Révision > Accepter > Accepter toutes les modifications, puis Révision > Supprimer > Supprimer tous les commentaires du document, seulement si la relecture est terminée. Sinon, choisissez au moins l’affichage Aucune marque.
 
 **Contrôle :** en affichage Toutes les marques, aucune bulle ni couleur de révision n’apparaît.
 
 ### 2. Nettoyer les informations cachées
+
+::: repere Fichier > Informations > Vérifier la présence de problèmes > Inspecter le document
 
 Fichier > Informations > Vérifier la présence de problèmes > Inspecter le document. Lancez l’inspection et supprimez commentaires, propriétés et informations personnelles si votre procédure le demande. Corrigez le titre dans Fichier > Informations > Propriétés : il s’affiche en haut du lecteur PDF.
 
@@ -28,17 +32,23 @@ Fichier > Informations > Vérifier la présence de problèmes > Inspecter le doc
 
 ### 3. Lancer l’export
 
+::: repere Fichier > Exporter > Créer un document PDF/XPS
+
 Fichier > Exporter > Créer un document PDF/XPS. Choisissez le dossier de diffusion et un nom daté : 2026-12-23_CR-conseil.pdf.
 
 **Contrôle :** le nom ne contient ni « v3 final final » ni espace en trop.
 
 ### 4. Régler les options
 
+::: repere Options > Créer des signets à l’aide de Titres > Balises de structure pour l’accessibilité > OK
+
 Cliquez sur Options : cochez Créer des signets à l’aide de Titres, Propriétés du document et Balises de structure de document pour l’accessibilité. Cochez Conforme à la norme PDF/A seulement si un archivage longue durée est demandé. Gardez Optimiser pour Standard si le document sera imprimé.
 
 **Contrôle :** les trois cases d’accessibilité et de navigation sont cochées.
 
 ### 5. Vérifier le PDF
+
+::: document Signets du PDF : | !1. Ouverture de séance | !2. Budget 2027 | 3. Questions diverses
 
 Ouvrez le PDF : panneau des signets, nombre de pages, liens cliquables, en-têtes et pieds de page, images. Essayez de sélectionner du texte.
 

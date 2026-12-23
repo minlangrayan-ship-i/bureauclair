@@ -4,10 +4,10 @@ import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import {
   ArrowDownToLine,
   BookOpen,
-  Headphones,
   Home,
   Menu,
-  Newspaper,
+  Mic,
+  PlayCircle,
   Search,
   Moon,
   Sun,
@@ -19,12 +19,12 @@ type InstallEvent = Event & {
   prompt: () => Promise<void>;
   userChoice: Promise<{ outcome: string }>;
 };
+// Quatre entrées seulement : le reste est dans le pied de page.
 const nav = [
-  ["/", "Accueil", Home],
-  ["/guides", "Tutoriels", BookOpen],
-  ["/outils", "Outils", Headphones],
-  ["/prompts", "IA & prompts", Sparkles],
-  ["/blog", "Blog", Newspaper],
+  ["/guides", "Guides", BookOpen],
+  ["/studio", "Transcrire", Mic],
+  ["/videos", "Vidéos", PlayCircle],
+  ["/atelier", "IA au bureau", Sparkles],
 ] as const;
 export default function Layout() {
   const [dark, setDark] = useState(() => {
@@ -133,22 +133,10 @@ export default function Layout() {
             id="navigation"
           >
             {nav.map(([url, title]) => (
-              <NavLink key={url} to={url} end={url === "/"}>
+              <NavLink key={url} to={url}>
                 {title}
               </NavLink>
             ))}
-            <NavLink to="/atelier">Atelier IA</NavLink>
-            <NavLink to="/parcours">Parcours</NavLink>
-            <NavLink to="/raccourcis" className="mobile-extra">
-              Raccourcis
-            </NavLink>
-            <NavLink to="/videos">Vidéos</NavLink>
-            <NavLink to="/competences" className="mobile-extra">
-              Compétences
-            </NavLink>
-            <NavLink to="/annuaire" className="mobile-extra">
-              Annuaire
-            </NavLink>
           </nav>
           <Link
             className="icon-button header-search"
@@ -241,14 +229,16 @@ export default function Layout() {
           </div>
           <div>
             <strong>À explorer</strong>
-            <Link to="/guides">Tutoriels pas à pas</Link>
-            <Link to="/studio">Studio de transcription</Link>
+            <Link to="/guides">Guides pas à pas</Link>
+            <Link to="/parcours">Parcours complets</Link>
+            <Link to="/studio">Transcrire une réunion</Link>
             <Link to="/prompts">Bibliothèque de prompts</Link>
+            <Link to="/outils">Outils et installation</Link>
           </div>
           <div>
             <strong>Pour avancer</strong>
             <Link to="/annuaire">Annuaire d’outils</Link>
-            <Link to="/videos">Vidéos YouTube</Link>
+            <Link to="/videos">Vidéos courtes</Link>
             <Link to="/raccourcis">Raccourcis et commandes</Link>
             <Link to="/competences">Couverture des compétences</Link>
             <Link to="/exercices">Exercices</Link>
@@ -279,16 +269,10 @@ export default function Layout() {
         </div>
       </footer>
       <nav className="bottom-nav" aria-label="Navigation mobile">
-        {nav.map(([url, title, Icon]) => (
+        {[["/", "Accueil", Home] as const, ...nav].map(([url, title, Icon]) => (
           <NavLink key={url} to={url} end={url === "/"}>
             <Icon size={20} />
-            <span>
-              {title === "Tutoriels"
-                ? "Guides"
-                : title === "IA & prompts"
-                  ? "IA"
-                  : title}
-            </span>
+            <span>{title === "IA au bureau" ? "IA" : title}</span>
           </NavLink>
         ))}
       </nav>

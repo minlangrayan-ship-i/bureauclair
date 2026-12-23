@@ -16,11 +16,15 @@ Fermez ou réduisez les fenêtres sans rapport : messagerie, dossiers RH, onglet
 
 ### 1. Lancer la capture d’une zone
 
+::: touches Windows + Maj + S | Impr. écran
+
 Appuyez sur Windows + Maj + S. L’écran s’assombrit et une petite barre apparaît en haut : Rectangle, Fenêtre, Plein écran ou Forme libre. Sur les versions récentes de Windows 11, la touche Impr. écran ouvre la même barre.
 
 **Contrôle :** la barre de l’Outil Capture est visible en haut de l’écran.
 
 ### 2. Choisir le bon mode
+
+::: repere Barre de capture > Fenêtre > cliquer sur la fenêtre utile
 
 Prenez Fenêtre pour une seule application, Rectangle pour un message d’erreur ou un tableau précis. Tracez la zone en gardant un peu de contexte : le nom du logiciel ou le titre de la fenêtre aide le destinataire.
 
@@ -28,17 +32,24 @@ Prenez Fenêtre pour une seule application, Rectangle pour un message d’erreur
 
 ### 3. Vérifier et masquer
 
+::: repere Notification « Capture copiée » > Rogner > Enregistrer
+
 Cliquez sur la notification pour ouvrir l’image dans l’Outil Capture. Rognez ce qui dépasse. Pour cacher un nom ou un numéro, recadrez ou couvrez-le d’un aplat opaque ; selon votre version, l’outil propose aussi de masquer du texte détecté. Le surligneur transparent ne cache rien.
 
 **Contrôle :** en zoomant à 200 %, aucune donnée personnelle n’est lisible.
 
 ### 4. Enregistrer avec un nom explicite
 
+::: touches Ctrl + S
+::: fichiers 2026-12-22_note-service.docx | !2026-12-23_erreur-saisie-facture.png
+
 Ctrl + S, puis choisissez PNG pour un écran (texte net) et un nom comme 2026-12-23_erreur-saisie-facture.png. Selon le réglage, Windows enregistre aussi automatiquement dans Images > Captures d’écran : supprimez ce double s’il contient des données sensibles.
 
 **Contrôle :** le fichier s’ouvre et le texte reste lisible.
 
 ### 5. Joindre et expliquer
+
+::: document Bonjour, | !En saisissant la facture FAC-118 ce matin vers 9 h 40, ce message est apparu : | [capture jointe] | Pouvez-vous m’indiquer comment débloquer la saisie ?
 
 Collez l’image (Ctrl + V) dans le message ou joignez le fichier. Ajoutez une phrase : ce que vous faisiez, ce qui s’est passé, l’heure. Une capture sans explication oblige le destinataire à deviner.
 

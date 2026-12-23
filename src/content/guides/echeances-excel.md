@@ -16,11 +16,16 @@ La colonne Échéance doit contenir de vraies dates (alignées à droite). Repé
 
 ### 1. Sélectionner les lignes de données
 
+::: document Zone Nom : A2 | !Sélection : A2:F121
+
 Sélectionnez A2:F121, sans la ligne d’en-têtes. La cellule active (blanche) doit être en A2 : les formules suivantes sont écrites pour la ligne 2.
 
 **Contrôle :** la zone Nom en haut à gauche affiche A2.
 
 ### 2. Créer la règle « en retard »
+
+::: repere Accueil > Mise en forme conditionnelle > Nouvelle règle > Utiliser une formule
+::: document !=ET($E2<AUJOURDHUI();$F2<>"Clos")
 
 Accueil > Mise en forme conditionnelle > Nouvelle règle > Utiliser une formule pour déterminer pour quelles cellules le format sera appliqué. Formule : =ET($E2<AUJOURDHUI();$F2<>"Clos"). Format > Remplissage rouge clair, texte rouge foncé.
 
@@ -28,11 +33,15 @@ Accueil > Mise en forme conditionnelle > Nouvelle règle > Utiliser une formule 
 
 ### 3. Créer la règle « sous 7 jours »
 
+::: document !=ET($E2>=AUJOURDHUI();$E2<=AUJOURDHUI()+7;$F2<>"Clos")
+
 Nouvelle règle, même méthode : =ET($E2>=AUJOURDHUI();$E2<=AUJOURDHUI()+7;$F2<>"Clos"). Remplissage orange clair.
 
 **Contrôle :** une ligne avec une échéance dans 3 jours est orange, dans 10 jours elle reste blanche.
 
 ### 4. Vérifier l’ordre des règles
+
+::: repere Mise en forme conditionnelle > Gérer les règles > Cette feuille
 
 Mise en forme conditionnelle > Gérer les règles > Afficher les règles pour : Cette feuille. La règle rouge doit être au-dessus. Vérifiez la colonne S’applique à : =$A$2:$F$121.
 
@@ -40,11 +49,15 @@ Mise en forme conditionnelle > Gérer les règles > Afficher les règles pour : 
 
 ### 5. Ajouter une alerte en texte
 
+::: document !=SI($F2="Clos";"";SI($E2<AUJOURDHUI();"En retard";SI($E2<=AUJOURDHUI()+7;"Sous 7 jours";"")))
+
 En G2 : =SI($F2="Clos";"";SI($E2<AUJOURDHUI();"En retard";SI($E2<=AUJOURDHUI()+7;"Sous 7 jours";""))). Recopiez vers le bas. Vous pouvez ensuite filtrer sur cette colonne.
 
 **Contrôle :** le nombre de « En retard » correspond aux lignes rouges.
 
 ### 6. Tester avec une date fictive
+
+::: touches Ctrl + ; | Ctrl + Z
 
 Changez temporairement une échéance à la date du jour (Ctrl + ;) puis à dans 20 jours. Observez les couleurs, puis Ctrl + Z.
 

@@ -16,11 +16,15 @@ Convenez avec un collègue qu’il vous remplace et notez son adresse génériqu
 
 ### 1. Ouvrir les réponses automatiques
 
+::: repere Fichier > Réponses automatiques
+
 Outlook classique : Fichier > Réponses automatiques. Nouvel Outlook ou Outlook sur le web : Paramètres > Comptes > Réponses automatiques.
 
 **Contrôle :** la fenêtre propose « Envoyer des réponses automatiques » ou un interrupteur équivalent.
 
 ### 2. Fixer la période
+
+::: repere Envoyer des réponses automatiques > N’envoyer que pendant cette période
 
 Cochez Envoyer des réponses automatiques puis N’envoyer que pendant cette période. Début : 24/12 à 08:00, fin : 02/01 à 18:00. Le message s’arrêtera seul, même si vous oubliez.
 
@@ -28,17 +32,23 @@ Cochez Envoyer des réponses automatiques puis N’envoyer que pendant cette pé
 
 ### 3. Rédiger le message interne
 
+::: document !Je suis absent·e jusqu’au 2 janvier inclus. | Pour les commandes, contactez Karim Diallo (poste 214).
+
 Onglet À l’intérieur de mon organisation : « Bonjour, je suis absent·e jusqu’au 2 janvier inclus. Pour les commandes, contactez Karim Diallo (poste 214). Pour le reste, je vous répondrai à mon retour. »
 
 **Contrôle :** le nom et le moyen de contact du remplaçant sont justes.
 
 ### 4. Rédiger le message externe
 
+::: repere À l’extérieur de mon organisation > Mes contacts uniquement
+
 Onglet À l’extérieur de mon organisation : cochez-le, choisissez Mes contacts uniquement ou Toute personne extérieure selon la règle de votre service. Texte sobre, sans motif de l’absence ni numéro personnel : « Je suis absent·e jusqu’au 2 janvier. Pour toute demande urgente : accueil@… ».
 
 **Contrôle :** aucune information personnelle ni interne n’apparaît.
 
 ### 5. Bloquer l’agenda et tester
+
+::: repere Calendrier > Nouvel événement > Afficher comme : Absent du bureau
 
 Créez un événement Absent du bureau sur la période dans votre calendrier : vos collègues le voient dans l’Assistant Planification. Le nouvel Outlook propose aussi de refuser automatiquement les nouvelles invitations. Demandez à un collègue de vous écrire après l’activation.
 

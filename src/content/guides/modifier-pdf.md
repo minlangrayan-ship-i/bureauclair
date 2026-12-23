@@ -16,11 +16,15 @@ Vérifiez que vous avez le droit de modifier ce document (auteur, contrat, docum
 
 ### 1. Repérer le type de PDF
 
+::: document Le texte se sélectionne : PDF texte | !Rien ne se sélectionne : scan (image)
+
 Ouvrez le PDF et essayez de sélectionner un mot. Si le texte se sélectionne, c’est un PDF texte : la conversion sera correcte. Si rien ne se sélectionne, c’est un scan (une image) : la conversion donnera souvent un résultat médiocre.
 
 **Contrôle :** vous savez si le document est un PDF texte ou un scan.
 
 ### 2. Ouvrir la copie dans Word
+
+::: repere Fichier > Ouvrir > Choisir la copie > OK
 
 Dans Word : Fichier > Ouvrir > choisissez la copie. Word prévient qu’il va convertir le PDF en document modifiable et que la mise en page peut différer. Validez par OK.
 
@@ -28,17 +32,25 @@ Dans Word : Fichier > Ouvrir > choisissez la copie. Word prévient qu’il va co
 
 ### 3. Comparer côte à côte
 
+::: touches Windows + Flèche gauche | Windows + Flèche droite
+
 Placez le PDF original et la copie Word côte à côte (Windows + Flèche gauche / droite). Parcourez chaque page : sauts de page, tableaux, puces, en-têtes, logos, caractères spéciaux (€, œ, apostrophes).
 
 **Contrôle :** le nombre de pages et l’ordre des blocs sont identiques.
 
 ### 4. Corriger uniquement ce qui est demandé
 
+::: repere Révision > Suivi des modifications
+::: touches Ctrl + F
+
 Modifiez la date. Activez Révision > Suivi des modifications avant si vous devez montrer la correction à quelqu’un. Ne retouchez pas la mise en forme ailleurs : chaque retouche peut décaler la suite.
 
 **Contrôle :** Ctrl + F sur l’ancienne date ne trouve plus rien.
 
 ### 5. Enregistrer deux fichiers
+
+::: touches F12
+::: fichiers programme-formation.pdf (original) | !programme-formation_corrige.docx | !programme-formation_corrige.pdf
 
 F12 > Document Word (.docx) pour garder une version modifiable, puis Fichier > Exporter > Créer un document PDF/XPS pour le nouveau PDF.
 

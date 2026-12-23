@@ -16,11 +16,15 @@ Six diapositives : titre, problème actuel, nouveau circuit, ce qui change pour 
 
 ### 1. Écrire le plan en mode Plan
 
+::: repere Affichage > Mode Plan
+
 Affichage > Mode Plan. Tapez le titre de la première diapositive, Entrée crée la suivante, Tab transforme une ligne en point de la diapositive au-dessus. Revenez en Affichage > Normal.
 
 **Contrôle :** six diapositives existent avec un titre qui est une phrase, pas un mot.
 
 ### 2. Choisir la bonne disposition
+
+::: repere Accueil > Disposition > Titre et contenu
 
 Accueil > Disposition : Titre et contenu pour une liste courte, Deux contenus pour un avant / après, Titre seul pour un schéma. N’empilez pas les zones de texte à la main : les dispositions gardent l’ordre de lecture.
 
@@ -28,17 +32,24 @@ Accueil > Disposition : Titre et contenu pour une liste courte, Deux contenus po
 
 ### 3. Remplacer le texte par un visuel quand c’est un circuit
 
+::: repere Insertion > SmartArt > Processus
+
 Pour le circuit de validation : Insertion > SmartArt > Processus, ou quelques formes reliées par des flèches. Une étape par forme, trois à cinq étapes.
 
 **Contrôle :** le circuit se comprend sans votre commentaire.
 
 ### 4. Vérifier la lisibilité
 
+::: repere Révision > Vérifier l’accessibilité
+
 Corps de texte à 24 points minimum, fort contraste, pas de texte sur une photo chargée. Ajoutez un texte de remplacement à chaque image utile (clic droit > Afficher le texte de remplacement) et marquez les images décoratives comme telles.
 
 **Contrôle :** Révision > Vérifier l’accessibilité n’affiche plus d’erreur.
 
 ### 5. Répéter en conditions réelles
+
+::: touches F5
+::: repere Diaporama > Vérification du minutage
 
 Lancez le diaporama (F5), parlez à voix haute, chronométrez. Diaporama > Vérification du minutage enregistre la durée de chaque diapositive si vous voulez l’analyser.
 

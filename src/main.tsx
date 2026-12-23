@@ -25,17 +25,29 @@ import Info from "./info";
 import "./styles.css";
 import "./refonte.css";
 const Studio = lazy(() => import("./Studio"));
-const Atelier = lazy(() => import('./Atelier'));
-const Shortcuts = lazy(() => import('./Resources').then(m=>({default:m.Shortcuts})));
-const Exercises = lazy(() => import('./Resources').then(m=>({default:m.Exercises})));
-const Workflows = lazy(() => import('./Workflows').then(m=>({default:m.Workflows})));
-const Videos = lazy(() => import('./Supplement').then(m=>({default:m.Videos})));
-const Competences = lazy(() => import('./Supplement').then(m=>({default:m.Competences})));
+const Atelier = lazy(() => import("./Atelier"));
+const Shortcuts = lazy(() =>
+  import("./Resources").then((m) => ({ default: m.Shortcuts })),
+);
+const Exercises = lazy(() =>
+  import("./Resources").then((m) => ({ default: m.Exercises })),
+);
+const Workflows = lazy(() =>
+  import("./Workflows").then((m) => ({ default: m.Workflows })),
+);
+const Videos = lazy(() =>
+  import("./Supplement").then((m) => ({ default: m.Videos })),
+);
+const Competences = lazy(() =>
+  import("./Supplement").then((m) => ({ default: m.Competences })),
+);
 function PageTitle() {
   const location = useLocation();
   useEffect(() => {
     const update = () => {
-      const title = Array.from(document.querySelectorAll('h1')).find(h=>h.getClientRects().length)?.textContent;
+      const title = Array.from(document.querySelectorAll("h1")).find(
+        (h) => h.getClientRects().length,
+      )?.textContent;
       if (title) {
         document.title = `${title} — BureauClair`;
         return true;
@@ -106,11 +118,15 @@ const router = makeRouter(
       <Route path="annuaire" element={<Directory />} />
       <Route path="outils" element={<Tools />} />
       <Route path="studio" element={<Studio />} />
-      {["confidentialite", "accessibilite", "editorial", "a-propos"].map(
-        (path) => (
-          <Route key={path} path={path} element={<Info />} />
-        ),
-      )}
+      {[
+        "confidentialite",
+        "accessibilite",
+        "editorial",
+        "a-propos",
+        "mentions-legales",
+      ].map((path) => (
+        <Route key={path} path={path} element={<Info />} />
+      ))}
       <Route path="atelier" element={<Atelier />} />
       <Route path="raccourcis" element={<Shortcuts />} />
       <Route path="exercices" element={<Exercises />} />

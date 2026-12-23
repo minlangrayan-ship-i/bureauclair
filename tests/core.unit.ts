@@ -23,6 +23,18 @@ describe("Recherche de tâches", () => {
     expect(search(guides, "sous-marin introuvable")).toEqual([]));
   it("retrouve le compte rendu", () =>
     expect(search(prompts, "compte rendu")[0].slug).toBe("compte-rendu"));
+  it.each([
+    ["capture d’écran", "capture-ecran"],
+    ["capture d'écran", "capture-ecran"],
+    ["tableau croisé dynamique", "tcd-factures"],
+    ["tableaux croisés", "tcd-factures"],
+    ["table des matières", "rapport-word-complexe"],
+    ["transcrire une réunion", "transcription-compte-rendu"],
+  ])("retrouve « %s »", (q, slug) =>
+    expect(search(guides, q).map((g) => g.slug)).toContain(slug),
+  );
+  it("corrige « exel »", () =>
+    expect(search(guides, "exel").length).toBeGreaterThan(3));
   it("normalise les accents", () =>
     expect(normalize("Échéances !")).toBe("echeances"));
 });

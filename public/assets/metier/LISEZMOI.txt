@@ -18,7 +18,8 @@ Fenêtres authentiques complètes, seulement redimensionnées, interface anglais
 et thème du poste. Captures des logiciels Microsoft, pas des images libres
 de droits ni des contrôles de notre application. Usage documentaire selon :
 https://www.microsoft.com/en-us/legal/intellectualproperty/copyright/permissions
-Microsoft ne sponsorise pas BureauClair. Contenus d'exercice créés pour BureauClair.
+Used with permission from Microsoft. Microsoft ne sponsorise pas BureauClair.
+Contenus d'exercice créés pour BureauClair.
 
 Tester sur des copies, vérifier les variantes de version et obtenir la
 validation du responsable avant toute application professionnelle.

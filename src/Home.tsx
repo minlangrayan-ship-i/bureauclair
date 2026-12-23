@@ -63,6 +63,7 @@ export default function Home() {
             width="1200"
             height="600"
           />
+          <span className="ai-image-label">Image générée par IA</span>
         </div>
         <aside className="intro-shortcuts">
           <Link to="/studio">

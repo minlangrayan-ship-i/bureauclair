@@ -32,6 +32,7 @@ import {
 } from "lucide-react";
 import { articles, guides, search } from "./lib/content";
 import { prompts } from "./content/prompts";
+import { parcoursIndex } from "./content/parcours";
 import { tools } from "./content/tools";
 import {
   ContentCard,
@@ -849,6 +850,8 @@ export function GlobalSearch() {
   const gs = search(guides, q);
   const ps = search(prompts, q);
   const as = search(articles, q);
+  const wf = search(parcoursIndex, q);
+  const total = gs.length + ps.length + as.length + wf.length;
   return (
     <>
       <PageHead
@@ -862,11 +865,29 @@ export function GlobalSearch() {
           {q ? (
             <>
               <p role="status">
-                {gs.length + ps.length + as.length} résultat
-                {gs.length + ps.length + as.length === 1 ? "" : "s"} pour « {q}{" "}
-                »
+                {total} résultat
+                {total === 1 ? "" : "s"} pour « {q} »
               </p>
-              {!gs.length && !ps.length && !as.length ? <Empty /> : null}
+              {!total ? <Empty /> : null}
+              {wf.length > 0 && (
+                <>
+                  <h2>Parcours guidés</h2>
+                  <div className="grid three">
+                    {wf.map((w) => (
+                      <Link
+                        className="panel"
+                        key={w.slug}
+                        to={"/parcours/" + w.slug}
+                      >
+                        <span className="tag">{w.category}</span>
+                        <h3>{w.title}</h3>
+                        <p>{w.description}</p>
+                        <span className="text-link">Suivre ce parcours →</span>
+                      </Link>
+                    ))}
+                  </div>
+                </>
+              )}
               {gs.length > 0 && (
                 <>
                   <h2>Tutoriels</h2>

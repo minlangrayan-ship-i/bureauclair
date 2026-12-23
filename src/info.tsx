@@ -34,6 +34,41 @@ const pages: Record<
         "Hébergement et journaux techniques",
         "BureauClair ne possède pas de base de données ni de compte utilisateur. L’hébergement GitHub Pages peut conserver l’adresse IP et des journaux techniques de visite pour la sécurité, selon sa politique de confidentialité. YouTube et les fournisseurs du modèle ont leurs propres traitements lorsque vous sollicitez leurs services. Aucun délai de conservation de leurs journaux n’est garanti par BureauClair. Avant un enregistrement, informez les personnes concernées et appliquez les règles de votre organisation. Aucune certification RGPD ou audit de sécurité complet n’est revendiqué.",
       ],
+      [
+        "Vos droits",
+        "BureauClair ne détient aucune donnée vous concernant, hormis un éventuel email que vous enverriez à l’éditeur. Vous pouvez demander l’accès, la rectification ou l’effacement de ces échanges en écrivant à l’adresse de contact indiquée dans les mentions légales. En cas de désaccord, vous pouvez saisir la CNIL (https://www.cnil.fr).",
+      ],
+    ],
+  },
+  "/mentions-legales": {
+    title: "Mentions légales",
+    description:
+      "Qui publie BureauClair, qui l’héberge et à qui appartiennent les contenus.",
+    sections: [
+      [
+        "Hébergeur",
+        "GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Site : https://github.com. Contact : https://support.github.com.",
+      ],
+      [
+        "Statut du site",
+        "BureauClair est un projet personnel non commercial, publié en version pilote. Il n’est pas un organisme de formation et ne délivre aucune certification. Les guides aident à réaliser une tâche ; ils ne remplacent pas le support informatique de votre organisation.",
+      ],
+      [
+        "Propriété intellectuelle",
+        "Les textes, guides, exercices et schémas sont créés pour BureauClair. Les fichiers d’exercice contiennent uniquement des données fictives. Toute reproduction substantielle demande l’accord de l’éditeur. Les bibliothèques logicielles utilisées restent sous leurs licences, consultables dans le dossier licenses du site.",
+      ],
+      [
+        "Marques et captures Microsoft",
+        "Microsoft, Windows, Word, Excel, PowerPoint et Outlook sont des marques du groupe Microsoft. Elles sont citées uniquement pour désigner les logiciels enseignés. BureauClair n’est ni affilié, ni sponsorisé, ni approuvé par Microsoft. Les captures d’écran des logiciels Microsoft fournies en PDF sont utilisées avec la permission de Microsoft (Used with permission from Microsoft).",
+      ],
+      [
+        "Images et vidéos",
+        "L’image d’accueil est une illustration générée par intelligence artificielle ; elle ne représente pas une personne réelle. Les vidéos proposées sont la propriété de leurs auteurs et restent hébergées par YouTube ; elles ne sont lues qu’après votre accord.",
+      ],
+      [
+        "Données personnelles",
+        "BureauClair ne collecte aucune donnée personnelle par formulaire ou compte. Le détail des traitements techniques figure sur la page Confidentialité. Pour toute question ou pour exercer vos droits, écrivez à l’éditeur. Vous pouvez aussi adresser une réclamation à la CNIL (https://www.cnil.fr).",
+      ],
     ],
   },
   "/accessibilite": {
@@ -127,12 +162,29 @@ export default function Info() {
                   ? "Accessibilité"
                   : path === "/editorial"
                     ? "Charte éditoriale"
-                    : "À propos & contact"}
+                    : path === "/mentions-legales"
+                      ? "Mentions légales"
+                      : "À propos & contact"}
               <span className="sr-only"> : {value.title}</span>
             </Link>
           ))}
         </aside>
         <article className="prose">
+          {location.pathname === "/mentions-legales" && (
+            <section>
+              <h2>Éditeur et directeur de la publication</h2>
+              <p>
+                {siteConfig.editor || "À renseigner avant publication"}, à titre
+                personnel.
+              </p>
+              {siteConfig.email && (
+                <p>
+                  Contact :{" "}
+                  <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
+                </p>
+              )}
+            </section>
+          )}
           {location.pathname === "/a-propos" && siteConfig.email && (
             <section>
               <h2>Contacter l’éditeur</h2>
@@ -150,7 +202,7 @@ export default function Info() {
               <p>{text}</p>
             </section>
           ))}
-          <p className="quiet">Dernière mise à jour : 25 novembre 2026.</p>
+          <p className="quiet">Dernière mise à jour : 23 décembre 2026.</p>
         </article>
       </div>
     </>

@@ -142,9 +142,7 @@ export default function Layout() {
             <NavLink to="/raccourcis" className="mobile-extra">
               Raccourcis
             </NavLink>
-            <NavLink to="/videos">
-              Vidéos
-            </NavLink>
+            <NavLink to="/videos">Vidéos</NavLink>
             <NavLink to="/competences" className="mobile-extra">
               Compétences
             </NavLink>
@@ -262,10 +260,15 @@ export default function Layout() {
             <Link to="/confidentialite">Confidentialité</Link>
             <Link to="/accessibilite">Accessibilité</Link>
             <Link to="/editorial">Charte éditoriale</Link>
+            <Link to="/mentions-legales">Mentions légales</Link>
           </div>
         </div>
         <div className="wrap footer-bottom">
-          <span>© 2026 BureauClair · Nom de travail</span>
+          <span>
+            © 2026 BureauClair · Nom de travail · Microsoft, Windows, Word,
+            Excel, PowerPoint et Outlook sont des marques du groupe Microsoft ;
+            BureauClair n’est ni affilié ni sponsorisé par Microsoft.
+          </span>
           <span>
             {offlineReady
               ? "Textes et exercices prêts hors ligne · YouTube requiert Internet"

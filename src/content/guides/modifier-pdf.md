@@ -1,31 +1,61 @@
-{"title": "Ouvrir une copie de PDF dans Word", "category": "PDF", "description": "Évaluer les limites de la conversion avant de modifier un PDF.", "minutes": 4, "level": "Débutant", "version": "Word Microsoft 365 / 2024 — Windows", "updated": "2026-11-24", "author": "BureauClair — rédaction initiale", "source": "https://support.microsoft.com/fr-fr/word/training/edit-a-pdf", "sourceLabel": "Documentation Microsoft", "keywords": ["modifier pdf conversion scan"], "shortcuts": []}
+{"title": "Modifier un PDF reçu en passant par une copie Word", "category": "PDF", "description": "Corriger un PDF texte dans Word, repérer ce que la conversion abîme et republier un PDF propre.", "minutes": 10, "level": "Intermédiaire", "version": "Word Microsoft 365 / 2024 — Windows", "updated": "2026-12-23", "author": "BureauClair", "source": "https://support.microsoft.com/fr-fr/word/training/edit-a-pdf", "sourceLabel": "Documentation Microsoft", "keywords": ["modifier pdf conversion scan corriger pdf word ouvrir pdf modifiable reconnaissance texte"], "shortcuts": ["Ctrl + O : ouvrir un fichier", "F12 : Enregistrer sous"]}
 
-## Votre objectif
+## Situation métier
 
-Évaluer les limites de la conversion avant de modifier un PDF.
+Un partenaire envoie le programme d’une formation en PDF avec une date erronée. Il n’a plus le fichier Word et vous demande de corriger. Modifier un PDF n’est pas prévu pour la mise en page fine : Word sait le convertir, mais le résultat doit être contrôlé ligne à ligne.
+
+## Résultat attendu
+
+Un nouveau PDF identique à l’original sauf la date corrigée, une copie Word modifiable conservée, et l’original intact.
+
+## Avant de commencer
+
+Vérifiez que vous avez le droit de modifier ce document (auteur, contrat, document signé : un document signé ne se corrige pas, il se refait et se re-signe). Copiez le PDF dans votre dossier de travail et renommez la copie, par exemple programme-formation_corrige.pdf.
 
 ## Les étapes
 
-### 1. Faire une copie
+### 1. Repérer le type de PDF
 
-Gardez l’original intact et travaillez sur une copie.
+Ouvrez le PDF et essayez de sélectionner un mot. Si le texte se sélectionne, c’est un PDF texte : la conversion sera correcte. Si rien ne se sélectionne, c’est un scan (une image) : la conversion donnera souvent un résultat médiocre.
 
-### 2. Ouvrir dans Word
+**Contrôle :** vous savez si le document est un PDF texte ou un scan.
 
-Choisissez Fichier puis Ouvrir et le PDF à convertir.
+### 2. Ouvrir la copie dans Word
 
-### 3. Comparer
+Dans Word : Fichier > Ouvrir > choisissez la copie. Word prévient qu’il va convertir le PDF en document modifiable et que la mise en page peut différer. Validez par OK.
 
-Contrôlez tableaux, colonnes et sauts de page après conversion.
+**Contrôle :** un document Word s’ouvre ; l’original PDF n’est pas modifié.
 
-### 4. Enregistrer séparément
+### 3. Comparer côte à côte
 
-Créez une nouvelle version et comparez-la à l’original.
+Placez le PDF original et la copie Word côte à côte (Windows + Flèche gauche / droite). Parcourez chaque page : sauts de page, tableaux, puces, en-têtes, logos, caractères spéciaux (€, œ, apostrophes).
 
-## Le bon réflexe
+**Contrôle :** le nombre de pages et l’ordre des blocs sont identiques.
 
-Les scans et mises en page complexes se convertissent mal. N’écrasez pas l’original.
+### 4. Corriger uniquement ce qui est demandé
+
+Modifiez la date. Activez Révision > Suivi des modifications avant si vous devez montrer la correction à quelqu’un. Ne retouchez pas la mise en forme ailleurs : chaque retouche peut décaler la suite.
+
+**Contrôle :** Ctrl + F sur l’ancienne date ne trouve plus rien.
+
+### 5. Enregistrer deux fichiers
+
+F12 > Document Word (.docx) pour garder une version modifiable, puis Fichier > Exporter > Créer un document PDF/XPS pour le nouveau PDF.
+
+**Contrôle :** le nouveau PDF s’ouvre et ressemble à l’original page par page.
+
+## Pièges fréquents
+
+- Corriger un scan converti sans relire : la reconnaissance confond souvent 1 et l, 0 et O, et les montants.
+- Écraser le PDF d’origine : vous perdez la preuve de ce qui avait été reçu.
+- Modifier un document signé, un devis accepté ou un acte : la correction doit venir de l’émetteur.
+
+## Avant de transmettre
+
+- Original conservé, copie corrigée nommée clairement.
+- Relecture page à page contre l’original.
+- Montants, dates et noms propres vérifiés un par un.
 
 ## Si votre écran est différent
 
-Les intitulés peuvent varier selon la langue, la version et les règles de votre organisation. Vérifiez votre version dans les informations du logiciel. Consultez la documentation liée avant toute modification d’un fichier important.
+Si votre organisation fournit Acrobat Pro ou un autre éditeur PDF, la modification directe peut être plus fidèle. Dans Word pour le web, l’ouverture d’un PDF passe par OneDrive et peut proposer d’autres options : vérifiez toujours le résultat.

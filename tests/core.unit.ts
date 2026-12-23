@@ -30,6 +30,14 @@ describe("Recherche de tâches", () => {
     ["tableaux croisés", "tcd-factures"],
     ["table des matières", "rapport-word-complexe"],
     ["transcrire une réunion", "transcription-compte-rendu"],
+    ["publipostage", "publipostage-convocations"],
+    ["message d'absence", "absence-outlook"],
+    ["signer un pdf", "signer-pdf"],
+    ["agenda de mon responsable", "agenda-partage-outlook"],
+    ["échéances proches", "echeances-excel"],
+    ["ordre du jour", "ordre-du-jour-convocation"],
+    ["relance facture impayée", "courrier-relance"],
+    ["renommer des fichiers", "nommer-classer-fichiers"],
   ])("retrouve « %s »", (q, slug) =>
     expect(search(guides, q).map((g) => g.slug)).toContain(slug),
   );
@@ -62,7 +70,7 @@ describe("Corpus initial et sources", () => {
   it("rend les sources et limites contrôlables", () => {
     for (const item of [...guides, ...articles]) {
       expect(item.source).toMatch(/^https:\/\//);
-      expect(item.updated).toMatch(/^2026-11-(24|25)$/);
+      expect(item.updated).toMatch(/^2026-(11-(24|25)|12-23)$/);
       expect(item.author).toBeTruthy();
       expect(item.version).toBeTruthy();
       expect(item.body).toContain("##");

@@ -70,14 +70,14 @@
     "case": "Situation administrative sur données fictives",
     "level": "À définir",
     "version": "Windows 10 / 11",
-    "guide": null,
+    "guide": "/guides/nommer-classer-fichiers",
     "exercise": null,
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
     "source": "https://support.microsoft.com/fr-fr/windows",
     "checkedAt": null,
-    "status": "non couvert",
-    "gap": "Aucun parcours dédié ; ne pas annoncer cette compétence comme couverte."
+    "status": "partiel",
+    "gap": "Guide écrit le 23/12/2026 ; exercice pratique et relecture par un formateur à prévoir."
   },
   {
     "software": "Windows",
@@ -102,14 +102,14 @@
     "case": "Situation administrative sur données fictives",
     "level": "À définir",
     "version": "Windows 10 / 11",
-    "guide": null,
+    "guide": "/guides/nommer-classer-fichiers",
     "exercise": null,
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
     "source": "https://support.microsoft.com/fr-fr/windows",
     "checkedAt": null,
-    "status": "non couvert",
-    "gap": "Aucun parcours dédié ; ne pas annoncer cette compétence comme couverte."
+    "status": "partiel",
+    "gap": "Guide écrit le 23/12/2026 ; exercice pratique et relecture par un formateur à prévoir."
   },
   {
     "software": "Windows",
@@ -134,14 +134,14 @@
     "case": "Situation administrative sur données fictives",
     "level": "À définir",
     "version": "Windows 10 / 11",
-    "guide": null,
+    "guide": "/guides/sauvegarde-windows",
     "exercise": null,
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
     "source": "https://support.microsoft.com/fr-fr/windows",
     "checkedAt": null,
-    "status": "non couvert",
-    "gap": "Aucun parcours dédié ; ne pas annoncer cette compétence comme couverte."
+    "status": "partiel",
+    "gap": "Guide écrit le 23/12/2026 ; exercice pratique et relecture par un formateur à prévoir."
   },
   {
     "software": "Windows",
@@ -326,7 +326,7 @@
     "case": "Situation administrative sur données fictives",
     "level": "Débutant",
     "version": "Microsoft 365 / 2024 bureau ; variantes non testées",
-    "guide": "/guides/courrier-word",
+    "guide": "/guides/modele-word",
     "exercise": "/guides/courrier-word#exercice",
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
@@ -342,7 +342,7 @@
     "case": "Cas fictif : un rapport mensuel doit rester lisible, avec des titres cohérents et une annexe large. La direction doit retrouver les sections sans refaire la pagination à la main.",
     "level": "Intermédiaire",
     "version": "Word bureau Microsoft 365 / 2024 ; Word pour le web ne propose pas toutes les opérations de section. Version native à contrôler sur votre poste.",
-    "guide": "/guides/rapport-word-complexe",
+    "guide": "/guides/styles-word",
     "exercise": "/guides/rapport-word-complexe#exercice",
     "file": "/assets/metier/rapport-mensuel-structure.docx",
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
@@ -454,7 +454,7 @@
     "case": "Situation administrative sur données fictives",
     "level": "Débutant",
     "version": "Microsoft 365 / 2024 bureau ; variantes non testées",
-    "guide": "/parcours/publipostage",
+    "guide": "/guides/publipostage-convocations",
     "exercise": "/parcours/publipostage",
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
@@ -470,14 +470,14 @@
     "case": "Situation administrative sur données fictives",
     "level": "À définir",
     "version": "Microsoft 365 / 2024 bureau ; variantes non testées",
-    "guide": null,
+    "guide": "/guides/modele-word",
     "exercise": null,
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
     "source": "https://support.microsoft.com/fr-fr/word",
     "checkedAt": null,
-    "status": "non couvert",
-    "gap": "Aucun parcours dédié ; ne pas annoncer cette compétence comme couverte."
+    "status": "partiel",
+    "gap": "Guide écrit le 23/12/2026 ; exercice pratique et relecture par un formateur à prévoir."
   },
   {
     "software": "Word",
@@ -502,14 +502,14 @@
     "case": "Situation administrative sur données fictives",
     "level": "À définir",
     "version": "Microsoft 365 / 2024 bureau ; variantes non testées",
-    "guide": null,
+    "guide": "/guides/suivi-modifications",
     "exercise": null,
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
     "source": "https://support.microsoft.com/fr-fr/word",
     "checkedAt": null,
-    "status": "non couvert",
-    "gap": "Aucun parcours dédié ; ne pas annoncer cette compétence comme couverte."
+    "status": "partiel",
+    "gap": "Guide écrit le 23/12/2026 ; exercice pratique et relecture par un formateur à prévoir."
   },
   {
     "software": "Word",
@@ -806,14 +806,14 @@
     "case": "Situation administrative sur données fictives",
     "level": "À définir",
     "version": "Microsoft 365 / 2024 bureau ; variantes non testées",
-    "guide": null,
+    "guide": "/guides/echeances-excel",
     "exercise": null,
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
     "source": "https://support.microsoft.com/fr-fr/excel",
     "checkedAt": null,
-    "status": "non couvert",
-    "gap": "Aucun parcours dédié ; ne pas annoncer cette compétence comme couverte."
+    "status": "partiel",
+    "gap": "Guide écrit le 23/12/2026 ; exercice pratique et relecture par un formateur à prévoir."
   },
   {
     "software": "Excel",
@@ -1014,14 +1014,14 @@
     "case": "Situation administrative sur données fictives",
     "level": "À définir",
     "version": "Microsoft 365 / 2024 bureau ; variantes non testées",
-    "guide": null,
+    "guide": "/guides/presentation-powerpoint",
     "exercise": null,
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
     "source": "https://support.microsoft.com/fr-fr/powerpoint",
     "checkedAt": null,
-    "status": "non couvert",
-    "gap": "Aucun parcours dédié ; ne pas annoncer cette compétence comme couverte."
+    "status": "partiel",
+    "gap": "Guide écrit le 23/12/2026 ; exercice pratique et relecture par un formateur à prévoir."
   },
   {
     "software": "PowerPoint",
@@ -1062,7 +1062,7 @@
     "case": "Cas fictif : cinq minutes de présentation pour expliquer les chiffres du mois, leurs limites et les actions à valider, sans projeter les notes personnelles.",
     "level": "Intermédiaire",
     "version": "PowerPoint bureau Microsoft 365 / 2024 ; contrôles web et mode Présentateur différents.",
-    "guide": "/guides/bilan-powerpoint",
+    "guide": "/guides/notes-powerpoint",
     "exercise": "/guides/bilan-powerpoint#exercice",
     "file": "/assets/metier/bilan-direction-5-diapos.pptx",
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
@@ -1110,14 +1110,14 @@
     "case": "Situation administrative sur données fictives",
     "level": "À définir",
     "version": "Microsoft 365 / 2024 bureau ; variantes non testées",
-    "guide": null,
+    "guide": "/guides/presentation-powerpoint",
     "exercise": null,
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
     "source": "https://support.microsoft.com/fr-fr/powerpoint",
     "checkedAt": null,
-    "status": "non couvert",
-    "gap": "Aucun parcours dédié ; ne pas annoncer cette compétence comme couverte."
+    "status": "partiel",
+    "gap": "Guide écrit le 23/12/2026 ; exercice pratique et relecture par un formateur à prévoir."
   },
   {
     "software": "Outlook",
@@ -1142,14 +1142,14 @@
     "case": "Situation administrative sur données fictives",
     "level": "À définir",
     "version": "Microsoft 365 / 2024 bureau ; variantes non testées",
-    "guide": null,
+    "guide": "/guides/modeles-reponse-outlook",
     "exercise": null,
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
     "source": "https://support.microsoft.com/fr-fr/outlook",
     "checkedAt": null,
-    "status": "non couvert",
-    "gap": "Aucun parcours dédié ; ne pas annoncer cette compétence comme couverte."
+    "status": "partiel",
+    "gap": "Guide écrit le 23/12/2026 ; exercice pratique et relecture par un formateur à prévoir."
   },
   {
     "software": "Outlook",
@@ -1190,14 +1190,14 @@
     "case": "Situation administrative sur données fictives",
     "level": "À définir",
     "version": "Microsoft 365 / 2024 bureau ; variantes non testées",
-    "guide": null,
+    "guide": "/guides/modeles-reponse-outlook",
     "exercise": null,
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
     "source": "https://support.microsoft.com/fr-fr/outlook",
     "checkedAt": null,
-    "status": "non couvert",
-    "gap": "Aucun parcours dédié ; ne pas annoncer cette compétence comme couverte."
+    "status": "partiel",
+    "gap": "Guide écrit le 23/12/2026 ; exercice pratique et relecture par un formateur à prévoir."
   },
   {
     "software": "Outlook",
@@ -1254,14 +1254,14 @@
     "case": "Situation administrative sur données fictives",
     "level": "À définir",
     "version": "Microsoft 365 / 2024 bureau ; variantes non testées",
-    "guide": null,
+    "guide": "/guides/agenda-partage-outlook",
     "exercise": null,
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
     "source": "https://support.microsoft.com/fr-fr/outlook",
     "checkedAt": null,
-    "status": "non couvert",
-    "gap": "Aucun parcours dédié ; ne pas annoncer cette compétence comme couverte."
+    "status": "partiel",
+    "gap": "Guide écrit le 23/12/2026 ; exercice pratique et relecture par un formateur à prévoir."
   },
   {
     "software": "Outlook",
@@ -1286,14 +1286,14 @@
     "case": "Situation administrative sur données fictives",
     "level": "À définir",
     "version": "Microsoft 365 / 2024 bureau ; variantes non testées",
-    "guide": null,
+    "guide": "/guides/planifier-reunion-outlook",
     "exercise": null,
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
     "source": "https://support.microsoft.com/fr-fr/outlook",
     "checkedAt": null,
-    "status": "non couvert",
-    "gap": "Aucun parcours dédié ; ne pas annoncer cette compétence comme couverte."
+    "status": "partiel",
+    "gap": "Guide écrit le 23/12/2026 ; exercice pratique et relecture par un formateur à prévoir."
   },
   {
     "software": "Outlook",
@@ -1318,14 +1318,14 @@
     "case": "Situation administrative sur données fictives",
     "level": "À définir",
     "version": "Microsoft 365 / 2024 bureau ; variantes non testées",
-    "guide": null,
+    "guide": "/guides/agenda-partage-outlook",
     "exercise": null,
     "file": null,
     "video": "Métadonnées contrôlées ; validation pédagogique partielle",
     "source": "https://support.microsoft.com/fr-fr/outlook",
     "checkedAt": null,
-    "status": "non couvert",
-    "gap": "Aucun parcours dédié ; ne pas annoncer cette compétence comme couverte."
+    "status": "partiel",
+    "gap": "Guide écrit le 23/12/2026 ; exercice pratique et relecture par un formateur à prévoir."
   },
   {
     "software": "Outlook",

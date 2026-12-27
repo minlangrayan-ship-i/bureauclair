@@ -27,11 +27,11 @@ test("T01–T04 recherche, contexte et protection des notes", async ({
     await page.goto("/guides?q=" + encodeURIComponent(q));
     await expect(page.locator(".content-card").first()).toContainText("Copier");
   }
-  await page.goto("/guides?categorie=Excel&duree=6&q=filtre");
+  await page.goto("/guides?categorie=Excel&duree=10&q=filtre");
   await page.locator(".content-card a").first().click();
   await page.getByRole("link", { name: /Retour aux tutoriels/ }).click();
   await expect(page).toHaveURL(/categorie=Excel/);
-  await expect(page).toHaveURL(/duree=6/);
+  await expect(page).toHaveURL(/duree=10/);
   await expect(page.getByRole("searchbox")).toHaveValue("filtre");
   await page.goto("/studio");
   await page.getByRole("tab", { name: "Notes manuelles" }).click();
@@ -44,7 +44,7 @@ test("T01–T04 recherche, contexte et protection des notes", async ({
     await d.dismiss();
   });
   await page
-    .getByRole("link", { name: "Blog", exact: true })
+    .getByRole("link", { name: "Guides", exact: true })
     .filter({ visible: true })
     .first()
     .click();

@@ -133,8 +133,7 @@ export function Guides() {
                   onChange={(e) => set("duree", e.target.value)}
                 >
                   <option>Tous</option>
-                  <option value="4">4 min maximum</option>
-                  <option value="6">6 min maximum</option>
+                  <option value="10">10 min maximum</option>
                   <option value="15">15 min maximum</option>
                   <option value="20">20 min maximum</option>
                 </select>

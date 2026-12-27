@@ -147,9 +147,9 @@ test("recherche, filtres, absence de résultat et retour conservé", async ({
   await expect(page).toHaveURL(/q=copier/);
   await page.goto("/guides");
   await page.getByRole("button", { name: "Excel", exact: true }).click();
-  await expect(page.locator(".content-card")).toHaveCount(6);
-  await page.getByLabel("Durée").selectOption("4");
-  await expect(page.locator(".content-card")).toHaveCount(3);
+  await expect(page.locator(".content-card")).toHaveCount(7);
+  await page.getByLabel("Durée").selectOption("10");
+  await expect(page.locator(".content-card")).toHaveCount(4);
   await page.getByRole("searchbox").fill("introuvablexyz");
   await expect(
     page.getByRole("heading", { name: "Aucun résultat pour cette recherche" }),
@@ -218,13 +218,13 @@ test("navigation et captures", async ({ page }, info) => {
     await expect(
       page
         .getByRole("navigation", { name: "Navigation principale" })
-        .getByRole("link", { name: "Annuaire" }),
+        .getByRole("link", { name: "Guides", exact: true }),
     ).toBeVisible();
     await page
       .getByRole("navigation", { name: "Navigation principale" })
-      .getByRole("link", { name: "Annuaire" })
+      .getByRole("link", { name: "Guides", exact: true })
       .click();
-    await expect(page).toHaveURL(/annuaire/);
+    await expect(page).toHaveURL(/guides/);
   }
   await page.goto("/");
   await page.waitForTimeout(800);

@@ -139,6 +139,23 @@ export default function Studio() {
           `Moteur CPU prêt en ${(data.ms / 1000).toFixed(1)} s. Choisissez un fichier puis lancez la transcription.`,
         );
       }
+      if (data.type === "partial") {
+        if (timer.current) clearTimeout(timer.current);
+        timer.current = setTimeout(stalled, 300000);
+        setText(data.text);
+        setSegments(data.chunks || []);
+        const pct = Math.round((data.done / data.total) * 100);
+        setPercent(pct);
+        const left =
+          data.done < data.total
+            ? Math.round(((data.ms / data.done) * (data.total - data.done)) / 60000)
+            : 0;
+        setMessage(
+          `Transcription en cours : passage ${data.done} sur ${data.total}` +
+            (left > 0 ? `, encore environ ${left} min` : "") +
+            ". Le texte s’affiche au fur et à mesure.",
+        );
+      }
       if (data.type === "result") {
         if (timer.current) clearTimeout(timer.current);
         const result = Array.isArray(data.result)
@@ -158,6 +175,11 @@ export default function Studio() {
         );
     };
     return w;
+  }
+  function stalled() {
+    fail(
+      "Aucun passage n’a avancé depuis 5 minutes. L’ordinateur est peut-être trop limité : essayez le mode « Légère » ou un extrait plus court.",
+    );
   }
   function load() {
     if (!consent || !supported) return;
@@ -223,13 +245,15 @@ export default function Studio() {
         { type: "transcribe", audio: decoded.samples, language },
         [decoded.samples.buffer],
       );
-      timer.current = setTimeout(
-        () =>
-          fail(
-            "L’analyse dépasse 10 minutes. L’appareil est peut-être trop limité pour cet extrait. Essayez un passage plus court.",
-          ),
-        600000,
+      setPercent(0);
+      // Le texte s'affiche dans la colonne du résultat : on l'amène à l'écran.
+      document
+        .querySelector(".engine-status")
+        ?.scrollIntoView({ behavior: "smooth", block: "start" });
+      setMessage(
+        "Transcription en cours. Le premier passage de 30 secondes s’affichera dans une minute environ ; aucun audio n’est envoyé.",
       );
+      timer.current = setTimeout(stalled, 300000);
     } catch (e) {
       if (job === request.current) {
         setStatus(modelReady.current ? "ready" : "idle");
@@ -453,9 +477,11 @@ export default function Studio() {
                     onChange={() => setModel("small")}
                   />
                   <span>
-                    <strong>Précise (recommandée)</strong> · environ 240 Mo à
-                    télécharger une fois · environ 1 mot faux sur 7 lors de
-                    notre essai
+                    <strong>Précise (recommandée)</strong> : environ 1 mot faux
+                    sur 7 lors de notre essai. Le navigateur télécharge une
+                    seule fois un fichier de 240 mégaoctets (Mo), puis le garde.
+                    Compter environ 1 minute et demie de calcul par minute
+                    d’audio sur un ordinateur courant.
                   </span>
                 </label>
                 <label className="checkbox">
@@ -466,8 +492,9 @@ export default function Studio() {
                     onChange={() => setModel("base")}
                   />
                   <span>
-                    <strong>Légère</strong> · environ 80 Mo · plus rapide mais
-                    environ 1 mot faux sur 3 : pour un ordinateur ancien
+                    <strong>Légère</strong> : deux fois plus rapide, mais environ
+                    1 mot faux sur 3. Fichier de 80 mégaoctets (Mo). Pour un
+                    ordinateur ancien.
                   </span>
                 </label>
               </fieldset>
@@ -588,11 +615,16 @@ export default function Studio() {
                   <progress
                     max={100}
                     value={percent}
-                    aria-label="Téléchargement de la ressource du modèle"
+                    aria-label={
+                      status === "transcribing"
+                        ? "Avancement de la transcription"
+                        : "Téléchargement de la ressource du modèle"
+                    }
                   />
                   <p className="quiet">
-                    {percent} % de la ressource en cours ; plusieurs fichiers
-                    peuvent être nécessaires.
+                    {status === "transcribing"
+                      ? `${percent} % de l’audio transcrit.`
+                      : `${percent} % de la ressource en cours ; plusieurs fichiers peuvent être nécessaires.`}
                   </p>
                 </>
               )}
@@ -616,18 +648,28 @@ export default function Studio() {
                       ))}
                     </span>
                     <h3>Le texte apparaîtra ici.</h3>
-                    <p>
-                      Choisissez un fichier, chargez le moteur puis lancez la
-                      transcription. Aucun texte d’exemple ne remplace votre
-                      résultat.
-                    </p>
+                    {busy && status !== "loading" ? (
+                      <p>
+                        Transcription en cours : le texte s’affichera ici par
+                        passages de 30 secondes, sans attendre la fin.
+                      </p>
+                    ) : (
+                      <p>
+                        Choisissez un fichier, chargez le moteur puis lancez la
+                        transcription. Aucun texte d’exemple ne remplace votre
+                        résultat.
+                      </p>
+                    )}
                   </div>
                 ) : (
                   <>
                     <label className="transcript-label">
-                      Transcription à relire et corriger
+                      {status === "transcribing"
+                        ? "Texte reconnu jusqu’ici (vous pourrez le corriger à la fin)"
+                        : "Transcription à relire et corriger"}
                       <textarea
                         value={text}
+                        readOnly={status === "transcribing"}
                         onChange={(e) => setText(e.target.value)}
                         rows={12}
                       />
@@ -738,7 +780,7 @@ export default function Studio() {
                   }}
                 >
                   <ArrowDownToLine size={16} />
-                  Exporter TXT
+                  Télécharger en texte simple (.txt)
                 </button>
                 <button
                   className="button primary"
@@ -765,7 +807,7 @@ export default function Studio() {
                   }
                 >
                   <ArrowDownToLine size={16} />
-                  Exporter DOCX
+                  Télécharger pour Word (.docx)
                 </button>
                 {exportText.trim() && (
                   <CopyButton

@@ -44,16 +44,49 @@ self.onmessage = async ({ data }) => {
       self.postMessage({ type: "ready", ms: performance.now() - start });
     } else if (data.type === "transcribe") {
       if (!transcriber) throw new Error("Moteur non chargé.");
-      const result = await transcriber(data.audio, {
-        language: data.language || "french",
-        task: "transcribe",
-        return_timestamps: true,
-        chunk_length_s: 30,
-        stride_length_s: 5,
-      });
+      // Découpage en passages de 30 s : le texte de chaque passage est envoyé
+      // dès qu'il est prêt, pour que la personne voie le résultat avancer.
+      const audio: Float32Array = data.audio;
+      const rate = 16000;
+      const size = 30 * rate;
+      const total = Math.max(1, Math.ceil(audio.length / size));
+      const chunks: { timestamp: [number, number | null]; text: string }[] = [];
+      const parts: string[] = [];
+      for (let i = 0; i < total; i++) {
+        const slice = audio.subarray(i * size, Math.min(audio.length, (i + 1) * size));
+        if (slice.length < rate / 2) continue;
+        const raw = await transcriber(slice, {
+          language: data.language || "french",
+          task: "transcribe",
+          return_timestamps: true,
+        });
+        const out = (Array.isArray(raw) ? raw[0] : raw) as {
+          text?: string;
+          chunks?: { timestamp: [number, number | null]; text: string }[];
+        };
+        const offset = i * 30;
+        const piece = (out.text || "").trim();
+        if (piece) parts.push(piece);
+        for (const c of out.chunks || [])
+          chunks.push({
+            text: c.text,
+            timestamp: [
+              (c.timestamp[0] ?? 0) + offset,
+              c.timestamp[1] == null ? null : c.timestamp[1] + offset,
+            ],
+          });
+        self.postMessage({
+          type: "partial",
+          text: parts.join(" "),
+          chunks,
+          done: i + 1,
+          total,
+          ms: performance.now() - start,
+        });
+      }
       self.postMessage({
         type: "result",
-        result,
+        result: { text: parts.join(" "), chunks },
         ms: performance.now() - start,
       });
     }

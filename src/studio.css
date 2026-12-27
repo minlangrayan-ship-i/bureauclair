@@ -286,3 +286,18 @@
   font-weight: 700;
   padding: 0 0.3rem;
 }
+.model-choice .checkbox {
+  align-items: flex-start;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.model-choice .checkbox input {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+  margin: 3px 0 0;
+}
+.model-choice .checkbox span {
+  font-weight: 400;
+}
+.engine-status { scroll-margin-top: 96px; }

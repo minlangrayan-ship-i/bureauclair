@@ -92,10 +92,10 @@ describe("Validation audio", () => {
     expect(
       validateFile({
         name: "x.wav",
-        size: 51 * 1024 * 1024,
+        size: 151 * 1024 * 1024,
         type: "audio/wav",
       }),
-    ).toContain("50 Mo");
+    ).toContain("150 Mo");
   });
   it("accepte les formats proposés sans présumer du codec", () =>
     expect(validateFile({ name: "x.m4a", size: 100, type: "audio/mp4" })).toBe(

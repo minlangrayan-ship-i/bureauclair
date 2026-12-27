@@ -101,6 +101,21 @@ export default function Studio() {
     );
     return () => clearInterval(id);
   }, [busy]);
+  // Empêche la mise en veille de l'écran pendant une longue transcription.
+  useEffect(() => {
+    if (status !== "transcribing") return;
+    let lock: { release: () => Promise<void> } | null = null;
+    const nav = navigator as Navigator & {
+      wakeLock?: { request: (t: "screen") => Promise<{ release: () => Promise<void> }> };
+    };
+    nav.wakeLock
+      ?.request("screen")
+      .then((l) => (lock = l))
+      .catch(() => undefined);
+    return () => {
+      lock?.release().catch(() => undefined);
+    };
+  }, [status]);
   function fail(detail: string) {
     stop();
     setStatus("error");
@@ -406,9 +421,10 @@ export default function Studio() {
                   Choisir un fichier
                 </label>
                 <small>
-                  WAV, MP3, M4A · 50 Mo maximum
+                  MP3, M4A ou WAV · jusqu’à 1 heure d’audio (150 Mo)
                   <br />
-                  Pilote limité à 10 minutes. Vidéo selon le codec.
+                  Une réunion d’une heure demande environ 1 à 2 heures de
+                  calcul : gardez l’onglet ouvert et l’ordinateur branché.
                 </small>
               </div>
               {file && (
@@ -607,7 +623,9 @@ export default function Studio() {
                 )}
                 <span>
                   {message}
-                  {busy ? ` · ${elapsed} s` : ""}
+                  {busy
+                    ? ` · ${elapsed < 60 ? `${elapsed} s` : timecode(elapsed)}`
+                    : ""}
                 </span>
               </div>
               {percent !== null && (
